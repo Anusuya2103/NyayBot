@@ -1,0 +1,74 @@
+{
+  "template_id": "labour_complaint",
+  "version": "2.0",
+  "title": { "en": "Labour / Employment Complaint", "ta": "தொழிலாளர் / வேலைவாய்ப்பு புகார்" },
+  "description": { "en": "File a complaint regarding unpaid wages, wrongful termination, workplace harassment, poor working conditions, or violation of labour laws under the Industrial Disputes Act, 1947 and other applicable labour legislation.", "ta": "செலுத்தப்படாத ஊதியம், தவறான பணிநீக்கம், பணியிட துன்புறுத்தல், மோசமான பணி நிலைமைகள் அல்லது தொழிலாளர் சட்டங்களை மீறுதல் தொடர்பாக தொழில்துறை சர்ச்சைச் சட்டம், 1947 மற்றும் பிற பொருந்தும் தொழிலாளர் சட்டங்களின் கீழ் புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "employment",
+  "authority": {
+    "name": { "en": "Labour Commissioner / Industrial Tribunal", "ta": "தொழிலாளர் ஆணையர் / தொழில் தீர்ப்பாயம்" },
+    "department": { "en": "Ministry of Labour and Employment", "ta": "தொழிலாளர் மற்றும் வேலைவாய்ப்பு அமைச்சகம்" },
+    "jurisdiction": { "en": "State / Central Level", "ta": "மாநில / மத்திய அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Industrial Disputes Act, 1947 — Section 2A: Dismissal of workman",
+      "Industrial Disputes Act, 1947 — Section 25F: Conditions precedent to retrenchment",
+      "Payment of Wages Act, 1936 — Section 5: Time of payment of wages",
+      "Factories Act, 1948 — Section 11: Cleanliness",
+      "Sexual Harassment of Women at Workplace Act, 2013 — Section 4: Internal Complaints Committee"
+    ],
+    "ta": [
+      "தொழில்துறை சர்ச்சைச் சட்டம், 1947 — பிரிவு 2A: தொழிலாளியை பணிநீக்கம் செய்தல்",
+      "தொழில்துறை சர்ச்சைச் சட்டம், 1947 — பிரிவு 25F: பணியிலிருந்து நீக்குவதற்கான முன்நிபந்தனைகள்",
+      "ஊதியம் வழங்கும் சட்டம், 1936 — பிரிவு 5: ஊதியம் வழங்கும் நேரம்",
+      "தொழிற்சாலைகள் சட்டம், 1948 — பிரிவு 11: தூய்மை",
+      "பணியிடத்தில் பெண்களுக்கு எதிரான பாலியல் துன்புறுத்தல் சட்டம், 2013 — பிரிவு 4: உள் புகார் குழு"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Complete Address", "ta": "முழு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "employer_name", "label": { "en": "Employer / Company Name", "ta": "முதலாளி / நிறுவனத்தின் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "employer_address", "label": { "en": "Employer / Company Registered Address", "ta": "முதலாளி / நிறுவனத்தின் பதிவு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "employment_start_date", "label": { "en": "Date of Joining", "ta": "சேர்ந்த தேதி" }, "type": "date", "validation": { "required": true } },
+    { "key": "employment_end_date", "label": { "en": "Date of Leaving / Termination (if applicable)", "ta": "வெளியேறிய / பணிநீக்கம் தேதி (பொருந்தினால்)" }, "type": "date" },
+    { "key": "complaint_type", "label": { "en": "Type of Labour Issue", "ta": "தொழிலாளர் பிரச்சினையின் வகை" }, "type": "select", "options": ["unpaid_wages", "wrongful_termination", "workplace_harassment", "poor_working_conditions", "overtime_violation", "no_contract", "no_benefits", "discrimination", "other"], "validation": { "required": true } },
+    { "key": "complaint_description", "label": { "en": "Detailed Description", "ta": "விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "relief_sought", "label": { "en": "Relief / Compensation Sought", "ta": "கோரப்படும் நிவாரணம் / இழப்பீடு" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 2000 } }
+  ],
+  "optional_fields": [
+    { "key": "wage_amount", "label": { "en": "Monthly Wage / Salary (₹)", "ta": "மாத ஊதியம் / சம்பளம் (₹)" }, "type": "number" },
+    { "key": "unpaid_amount", "label": { "en": "Total Unpaid Amount (₹)", "ta": "மொத்த நிலுவைத் தொகை (₹)" }, "type": "number" },
+    { "key": "employee_id", "label": { "en": "Employee ID / PF Number", "ta": "பணியாளர் ID / PF எண்" }, "type": "text" },
+    { "key": "designation", "label": { "en": "Job Title / Designation", "ta": "பணி தலைப்பு / பதவி" }, "type": "text" },
+    { "key": "working_days", "label": { "en": "Number of Days Worked per Week", "ta": "வாரத்திற்கு வேலை செய்த நாட்கள்" }, "type": "number" },
+    { "key": "notice_period", "label": { "en": "Notice Period Details (if applicable)", "ta": "அறிவிப்பு கால விவரங்கள் (பொருந்தினால்)" }, "type": "textarea" }
+  ],
+  "documents_required": [
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "employment_letter", "label": { "en": "Appointment / Offer Letter", "ta": "நியமனம் / சலுகை கடிதம்" }, "mandatory": true },
+    { "key": "salary_slips", "label": { "en": "Last 3 Months Salary Slips", "ta": "கடந்த 3 மாத சம்பள சீட்டுகள்" }, "mandatory": false },
+    { "key": "bank_statements", "label": { "en": "Bank Statements Showing Salary Credits", "ta": "சம்பள வரவுகளைக் காட்டும் வங்கி அறிக்கைகள்" }, "mandatory": false },
+    { "key": "termination_letter", "label": { "en": "Termination / Resignation Letter (if applicable)", "ta": "பணிநீக்கம் / ராஜினாமா கடிதம் (பொருந்தினால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{employer_name}}": { "type": "text", "description": { "en": "Company or employer name", "ta": "நிறுவனம் அல்லது முதலாளி பெயர்" } },
+    "{{employment_start_date}}": { "type": "date", "description": { "en": "When you started working", "ta": "நீங்கள் வேலையைத் தொடங்கிய தேதி" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the labour issue in detail", "ta": "தொழிலாளர் பிரச்சினையை விரிவாக விவரிக்கவும்" } },
+    "{{relief_sought}}": { "type": "textarea", "description": { "en": "What compensation or remedy do you seek?", "ta": "என்ன இழப்பீடு அல்லது தீர்வை நீங்கள் கோருகிறீர்கள்?" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], resident of [Address], was employed at [Employer Name] as [Designation] from [Start Date] to [End Date]. My complaint pertains to [complaint type]. The details are as follows: [description]. Despite bringing this to the employer's attention, no action has been taken. I seek [relief sought]. I request the Labour Commissioner to intervene and provide appropriate relief.",
+    "ta": "நான், [மனுதாரர் பெயர்], [முகவரி]-ல் வசிப்பவர், [தொடக்க தேதி] முதல் [இறுதி தேதி] வரை [முதலாளி பெயர்]-ல் [பதவி] ஆக பணியாற்றினேன். எனது புகார் [புகார் வகை]-ஐ சார்ந்தது. விவரங்கள் பின்வருமாறு: [விளக்கம்]. இதை முதலாளியின் கவனத்திற்கு கொண்டு வந்தும், எந்த நடவடிக்கையும் எடுக்கப்படவில்லை. நான் [நிவாரணம்] கோருகிறேன். தொழிலாளர் ஆணையர் தலையிட்டு பொருத்தமான நிவாரணம் வழங்குமாறு கேட்டுக்கொள்கிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "employment", "complexity": "medium", "estimated_time_minutes": 35,
+    "fee_required": false, "legal_aid_available": true, "limitation_period_days": 365,
+    "applicable_for_states": ["all"],
+    "tags": ["labour", "employment", "wages", "termination", "harassment", "workplace"]
+  }
+}

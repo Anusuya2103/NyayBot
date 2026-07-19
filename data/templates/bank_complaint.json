@@ -1,0 +1,70 @@
+{
+  "template_id": "bank_complaint",
+  "version": "2.0",
+  "title": { "en": "Bank / Financial Complaint", "ta": "வங்கி / நிதி புகார்" },
+  "description": { "en": "File a complaint regarding banking issues including unauthorized transactions, ATM fraud, loan disputes, account errors, credit card issues, or banking service deficiencies to the Banking Ombudsman.", "ta": "அங்கீகரிக்கப்படாத பரிவர்த்தனைகள், ஏடிஎம் மோசடி, கடன் தகராறுகள், கணக்கு பிழைகள், கிரெடிட் கார்டு பிரச்சினைகள் அல்லது வங்கி சேவை குறைபாடுகள் உள்ளிட்ட வங்கி பிரச்சினைகள் தொடர்பாக வங்கி நீதிபதியிடம் புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "bank",
+  "authority": {
+    "name": { "en": "Banking Ombudsman / RBI", "ta": "வங்கி நீதிபதி / ஆர்பிஐ" },
+    "department": { "en": "Reserve Bank of India (RBI)", "ta": "இந்திய ரிசர்வ் வங்கி (RBI)" },
+    "jurisdiction": { "en": "State / National Level", "ta": "மாநில / தேசிய அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Banking Regulation Act, 1949 — Section 21: Powers of RBI over banking companies",
+      "Banking Ombudsman Scheme, 2006 — Clause 8: Grounds of complaint",
+      "Negotiable Instruments Act, 1882 — Section 138: Dishonour of cheque",
+      "Reserve Bank of India Act, 1934"
+    ],
+    "ta": [
+      "வங்கி ஒழுங்குமுறை சட்டம், 1949 — பிரிவு 21: வங்கி நிறுவனங்கள் மீதான RBI-ன் அதிகாரங்கள்",
+      "வங்கி நீதிபதி திட்டம், 2006 — பிரிவு 8: புகாருக்கான அடிப்படைகள்",
+      "பரிமாற்ற தகுதி ஆவணங்கள் சட்டம், 1882 — பிரிவு 138: காசோலை நிராகரிப்பு",
+      "இந்திய ரிசர்வ் வங்கி சட்டம், 1934"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name as per Bank Records", "ta": "வங்கி பதிவுகளின்படி முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Registered Address with Bank", "ta": "வங்கியில் பதிவு செய்த முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Registered Phone Number", "ta": "பதிவு செய்த தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "complainant_email", "label": { "en": "Email Address", "ta": "மின்னஞ்சல் முகவரி" }, "type": "email", "validation": { "pattern": "^[\\w.-]+@[\\w.-]+\\.\\w{2,}$" } },
+    { "key": "bank_name", "label": { "en": "Name of Bank", "ta": "வங்கியின் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "branch_name", "label": { "en": "Branch Name and Address", "ta": "கிளையின் பெயர் மற்றும் முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "account_number", "label": { "en": "Account Number (last 4 digits)", "ta": "கணக்கு எண் (கடைசி 4 இலக்கங்கள்)" }, "type": "text", "validation": { "min_length": 4, "max_length": 4, "pattern": "^\\d{4}$" } },
+    { "key": "complaint_type", "label": { "en": "Type of Complaint", "ta": "புகார் வகை" }, "type": "select", "options": ["unauthorized_transaction", "atm_fraud", "loan_dispute", "account_error", "credit_card_issue", "cheque_bounce", "service_deficiency", "interest_dispute", "other"], "validation": { "required": true } },
+    { "key": "complaint_description", "label": { "en": "Detailed Description", "ta": "விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "relief_sought", "label": { "en": "Compensation / Relief Sought (₹)", "ta": "கோரப்படும் இழப்பீடு / நிவாரணம் (₹)" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 2000 } }
+  ],
+  "optional_fields": [
+    { "key": "transaction_date", "label": { "en": "Date of Disputed Transaction", "ta": "சர்ச்சைக்குரிய பரிவர்த்தனை தேதி" }, "type": "date" },
+    { "key": "transaction_amount", "label": { "en": "Transaction Amount (₹)", "ta": "பரிவர்த்தனை தொகை (₹)" }, "type": "number" },
+    { "key": "reference_number", "label": { "en": "Transaction Reference Number", "ta": "பரிவர்த்தனை குறிப்பு எண்" }, "type": "text" },
+    { "key": "complaint_reference", "label": { "en": "Previous Complaint Reference with Bank", "ta": "வங்கியில் முந்தைய புகார் குறிப்பு" }, "type": "text" },
+    { "key": "loan_account", "label": { "en": "Loan Account Number", "ta": "கடன் கணக்கு எண்" }, "type": "text" }
+  ],
+  "documents_required": [
+    { "key": "bank_statement", "label": { "en": "Bank Statement for Relevant Period", "ta": "தொடர்புடைய காலத்திற்கான வங்கி அறிக்கை" }, "mandatory": true },
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "transaction_proof", "label": { "en": "Transaction Proof / SMS / Email", "ta": "பரிவர்த்தனை ஆதாரம் / SMS / மின்னஞ்சல்" }, "mandatory": true },
+    { "key": "complaint_copy", "label": { "en": "Copy of Complaint Filed with Bank", "ta": "வங்கியில் தாக்கல் செய்த புகாரின் நகல்" }, "mandatory": true },
+    { "key": "cheque_copy", "label": { "en": "Copy of Cheque (if cheque bounce)", "ta": "காசோலையின் நகல் (காசோலை நிராகரிப்பு என்றால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your name as per bank records", "ta": "வங்கி பதிவுகளின்படி உங்கள் பெயர்" } },
+    "{{bank_name}}": { "type": "text", "description": { "en": "Name of your bank", "ta": "உங்கள் வங்கியின் பெயர்" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the banking issue in detail", "ta": "வங்கி பிரச்சினையை விரிவாக விவரிக்கவும்" } },
+    "{{relief_sought}}": { "type": "textarea", "description": { "en": "What compensation or resolution do you seek?", "ta": "என்ன இழப்பீடு அல்லது தீர்வை நீங்கள் கோருகிறீர்கள்?" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], holder of Account [Account Number] with [Bank Name], [Branch] branch, hereby submit this complaint regarding [complaint type]. On [Date], [description of incident]. I reported this to the bank on [Date] but no satisfactory resolution has been provided. I have filed a complaint with the branch and received reference no. [Reference]. I request the Banking Ombudsman to direct the bank to provide relief of ₹[Amount].",
+    "ta": "நான், [மனுதாரர் பெயர்], [வங்கி பெயர்], [கிளை] கிளையில் கணக்கு எண் [கணக்கு எண்] வைத்திருப்பவர், [புகார் வகை] தொடர்பாக இந்தப் புகாரைச் சமர்ப்பிக்கிறேன். [தேதி] அன்று, [சம்பவ விளக்கம்]. நான் [தேதி] அன்று இதை வங்கியில் தெரிவித்தும், திருப்திகரமான தீர்வு வழங்கப்படவில்லை. நான் கிளையில் புகார் தாக்கல் செய்து குறிப்பு எண் [குறிப்பு] பெற்றுள்ளேன். வங்கி ₹[தொகை] நிவாரணம் வழங்க உத்தரவிடுமாறு வங்கி நீதிபதியிடம் கேட்டுக்கொள்கிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "finance", "complexity": "medium", "estimated_time_minutes": 35,
+    "fee_required": false, "legal_aid_available": true, "limitation_period_days": 365,
+    "applicable_for_states": ["all"],
+    "tags": ["bank", "finance", "fraud", "loan", "atm", "ombudsman", "rbi"]
+  }
+}

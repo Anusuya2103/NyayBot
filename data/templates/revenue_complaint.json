@@ -1,0 +1,67 @@
+{
+  "template_id": "revenue_complaint",
+  "version": "2.0",
+  "title": { "en": "Revenue / Land Records Complaint", "ta": "வருவாய் / நில பதிவுகள் புகார்" },
+  "description": { "en": "File a complaint regarding land revenue issues including patta transfer, survey errors, land record corrections, inheritance disputes, or encroachment on government land.", "ta": "பட்டா மாற்றம், கணக்கெடுப்பு பிழைகள், நில பதிவு திருத்தங்கள், உரிமை தகராறுகள் அல்லது அரசு நிலத்தில் அத்துமீறல் உள்ளிட்ட நில வருவாய் பிரச்சினைகள் தொடர்பாக புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "revenue",
+  "authority": {
+    "name": { "en": "Tahsildar / Revenue Divisional Officer (RDO)", "ta": "தாசில்தார் / வருவாய் கோட்ட அதிகாரி (RDO)" },
+    "department": { "en": "Revenue Department", "ta": "வருவாய்த்துறை" },
+    "jurisdiction": { "en": "Taluk / Division Level", "ta": "தாலுகா / கோட்ட அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Land Revenue Code — Patta transfer and mutation",
+      "Registration Act, 1908 — Section 17: Documents requiring registration",
+      "Indian Stamp Act, 1899 — Payment of stamp duty",
+      "Tamil Nadu Patta Pass Book Act, 1983"
+    ],
+    "ta": [
+      "நில வருவாய் குறியீடு — பட்டா மாற்றம் மற்றும் பெயர் மாற்றம்",
+      "பதிவு சட்டம், 1908 — பிரிவு 17: பதிவு தேவைப்படும் ஆவணங்கள்",
+      "இந்திய முத்திரை சட்டம், 1899 — முத்திரை கட்டணம் செலுத்துதல்",
+      "தமிழ்நாடு பட்டா பாஸ் புத்தக சட்டம், 1983"
+    ]
+  },
+  "required_fields": [
+    { "key": "applicant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "applicant_address", "label": { "en": "Complete Address", "ta": "முழு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "applicant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "district", "label": { "en": "District", "ta": "மாவட்டம்" }, "type": "text", "validation": { "min_length": 2, "max_length": 100 } },
+    { "key": "taluk", "label": { "en": "Taluk", "ta": "தாலுகா" }, "type": "text", "validation": { "min_length": 2, "max_length": 100 } },
+    { "key": "village", "label": { "en": "Village / Town", "ta": "கிராமம் / நகரம்" }, "type": "text", "validation": { "min_length": 2, "max_length": 100 } },
+    { "key": "survey_number", "label": { "en": "Survey Number / Plot Number", "ta": "கணக்கெடுப்பு எண் / மனை எண்" }, "type": "text", "validation": { "min_length": 2, "max_length": 50 } },
+    { "key": "complaint_type", "label": { "en": "Type of Request", "ta": "கோரிக்கை வகை" }, "type": "select", "options": ["patta_transfer", "survey_correction", "record_correction", "inheritance", "encroachment", "land_tax", "patta_passbook", "other"], "validation": { "required": true } },
+    { "key": "complaint_description", "label": { "en": "Detailed Description", "ta": "விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 30, "max_length": 5000 } }
+  ],
+  "optional_fields": [
+    { "key": "patta_number", "label": { "en": "Current Patta Number", "ta": "தற்போதைய பட்டா எண்" }, "type": "text" },
+    { "key": "document_number", "label": { "en": "Document Registration Number", "ta": "ஆவண பதிவு எண்" }, "type": "text" },
+    { "key": "previous_application", "label": { "en": "Previous Application Reference", "ta": "முந்தைய விண்ணப்ப குறிப்பு" }, "type": "text" },
+    { "key": "land_extent", "label": { "en": "Land Extent (in cents/acres)", "ta": "நில அளவு (சென்ட்/ஏக்கரில்)" }, "type": "text" }
+  ],
+  "documents_required": [
+    { "key": "patta_copy", "label": { "en": "Copy of Current Patta / Chitta", "ta": "தற்போதைய பட்டா / சிட்டா நகல்" }, "mandatory": true },
+    { "key": "sale_deed", "label": { "en": "Sale Deed / Title Document", "ta": "விற்பனை ஆவணம் / உரிமை ஆவணம்" }, "mandatory": true },
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "tax_receipts", "label": { "en": "Land Tax Receipts", "ta": "நில வரி ரசீதுகள்" }, "mandatory": false },
+    { "key": "legal_heir_certificate", "label": { "en": "Legal Heir Certificate (for inheritance)", "ta": "சட்ட வாரிசு சான்றிதழ் (உரிமைக்காக)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{applicant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{survey_number}}": { "type": "text", "description": { "en": "Survey number of the land", "ta": "நிலத்தின் கணக்கெடுப்பு எண்" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the revenue issue in detail", "ta": "வருவாய் பிரச்சினையை விரிவாக விவரிக்கவும்" } }
+  },
+  "sample_text": {
+    "en": "I, [Applicant Name], S/o [Father Name], resident of [Address], am the lawful owner of land bearing Survey No. [Survey Number] in [Village], [Taluk], [District]. I request [complaint type] for the following reasons: [description]. I have enclosed all required documents. I request early action.",
+    "ta": "நான், [விண்ணப்பதாரர் பெயர்], [தந்தை பெயர்] மகன்/மகள், [முகவரி]-ல் வசிப்பவர், [கிராமம்], [தாலுகா], [மாவட்டம்]-ல் உள்ள கணக்கெடுப்பு எண் [கணக்கெடுப்பு எண்] கொண்ட நிலத்தின் சட்டப்பூர்வ உரிமையாளர். பின்வரும் காரணங்களுக்காக [கோரிக்கை வகை] கோருகிறேன்: [விளக்கம்]. தேவையான அனைத்து ஆவணங்களையும் இணைத்துள்ளேன். விரைந்து நடவடிக்கை எடுக்குமாறு கேட்டுக்கொள்கிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "revenue", "complexity": "medium", "estimated_time_minutes": 30,
+    "fee_required": false, "legal_aid_available": false, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["revenue", "patta", "land", "survey", "tax", "inheritance"]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "template_id": "property_dispute",
+  "version": "2.0",
+  "title": { "en": "Property Dispute Complaint", "ta": "சொத்து தகராறு புகார்" },
+  "description": { "en": "File a complaint regarding property disputes including illegal occupation, boundary disputes, title disputes, encroachment, or fraudulent property transactions.", "ta": "சட்டவிரோத ஆக்கிரமிப்பு, எல்லை தகராறுகள், உரிமை தகராறுகள், அத்துமீறல் அல்லது மோசடி சொத்து பரிவர்த்தனைகள் உள்ளிட்ட சொத்து தகராறுகள் தொடர்பாக புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "property",
+  "authority": {
+    "name": { "en": "Sub-Registrar / District Registrar / Civil Court", "ta": "துணைப் பதிவாளர் / மாவட்ட பதிவாளர் / சிவில் நீதிமன்றம்" },
+    "department": { "en": "Revenue Department / Registration Department", "ta": "வருவாய்த்துறை / பதிவுத் துறை" },
+    "jurisdiction": { "en": "Taluk / District Level", "ta": "தாலுகா / மாவட்ட அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Transfer of Property Act, 1882 — Section 5: Transfer of property defined",
+      "Transfer of Property Act, 1882 — Section 54: Sale defined",
+      "Indian Penal Code, 1860 — Section 420: Cheating in property transactions",
+      "Indian Penal Code, 1860 — Section 447: Criminal trespass",
+      "Specific Relief Act, 1963 — Section 5: Recovery of specific immovable property"
+    ],
+    "ta": [
+      "சொத்து மாற்றச் சட்டம், 1882 — பிரிவு 5: சொத்து மாற்றம் வரையறை",
+      "சொத்து மாற்றச் சட்டம், 1882 — பிரிவு 54: விற்பனை வரையறை",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 420: சொத்து பரிவர்த்தனைகளில் ஏமாற்றுதல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 447: குற்றவியல் அத்துமீறல்",
+      "குறிப்பிட்ட நிவாரணச் சட்டம், 1963 — பிரிவு 5: குறிப்பிட்ட அசையாச் சொத்தை மீட்டல்"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Complete Address", "ta": "முழு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "property_address", "label": { "en": "Property Address / Description", "ta": "சொத்து முகவரி / விளக்கம்" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 1000 } },
+    { "key": "property_type", "label": { "en": "Property Type", "ta": "சொத்து வகை" }, "type": "select", "options": ["land", "house", "apartment", "commercial", "agricultural", "other"], "validation": { "required": true } },
+    { "key": "dispute_type", "label": { "en": "Type of Dispute", "ta": "தகராறு வகை" }, "type": "select", "options": ["illegal_occupation", "boundary_dispute", "title_dispute", "encroachment", "fraudulent_transaction", "succession_dispute", "other"], "validation": { "required": true } },
+    { "key": "dispute_description", "label": { "en": "Detailed Description of Dispute", "ta": "தகராறின் விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "relief_sought", "label": { "en": "Relief / Action Sought", "ta": "கோரப்படும் நிவாரணம் / நடவடிக்கை" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 2000 } }
+  ],
+  "optional_fields": [
+    { "key": "survey_number", "label": { "en": "Survey / Plot Number", "ta": "கணக்கெடுப்பு / மனை எண்" }, "type": "text" },
+    { "key": "patta_number", "label": { "en": "Patta Number / Khata Number", "ta": "பட்டா எண் / காதா எண்" }, "type": "text" },
+    { "key": "property_value", "label": { "en": "Approximate Property Value (₹)", "ta": "சொத்தின் தோராய மதிப்பு (₹)" }, "type": "number" },
+    { "key": "opposite_party", "label": { "en": "Name of Opposite Party", "ta": "எதிர்க்கட்சியின் பெயர்" }, "type": "text" },
+    { "key": "previous_litigation", "label": { "en": "Previous Court Cases (if any)", "ta": "முந்தைய நீதிமன்ற வழக்குகள் (ஏதேனும் இருந்தால்)" }, "type": "textarea" }
+  ],
+  "documents_required": [
+    { "key": "title_deed", "label": { "en": "Title Deed / Sale Deed", "ta": "உரிமை ஆவணம் / விற்பனை ஆவணம்" }, "mandatory": true },
+    { "key": "patta_chitta", "label": { "en": "Patta / Chitta / FMB Sketch", "ta": "பட்டா / சிட்டா / FMB வரைபடம்" }, "mandatory": true },
+    { "key": "tax_receipts", "label": { "en": "Property Tax Receipts", "ta": "சொத்து வரி ரசீதுகள்" }, "mandatory": true },
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "encumbrance_certificate", "label": { "en": "Encumbrance Certificate", "ta": "சுமைச் சான்றிதழ்" }, "mandatory": false },
+    { "key": "photos", "label": { "en": "Photographs of Property", "ta": "சொத்தின் புகைப்படங்கள்" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{property_address}}": { "type": "textarea", "description": { "en": "Full address and description of the property", "ta": "சொத்தின் முழு முகவரி மற்றும் விளக்கம்" } },
+    "{{dispute_description}}": { "type": "textarea", "description": { "en": "Describe the property dispute in detail", "ta": "சொத்து தகராறை விரிவாக விவரிக்கவும்" } },
+    "{{relief_sought}}": { "type": "textarea", "description": { "en": "What action or relief do you seek?", "ta": "என்ன நடவடிக்கை அல்லது நிவாரணத்தை நீங்கள் கோருகிறீர்கள்?" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], resident of [Address], am the lawful owner of the property located at [Property Address] bearing Survey No. [Survey Number]. The respondent has [dispute type] which is described as follows: [description]. Despite my requests, the issue remains unresolved. I seek [relief sought] and request the appropriate authority to intervene.",
+    "ta": "நான், [மனுதாரர் பெயர்], [முகவரி]-ல் வசிப்பவர், [சொத்து முகவரி]-ல் உள்ள கணக்கெடுப்பு எண் [கணக்கெடுப்பு எண்] கொண்ட சொத்தின் சட்டப்பூர்வ உரிமையாளர். பதிலளிப்பவர் [தகராறு வகை] செய்துள்ளார், இது பின்வருமாறு விவரிக்கப்படுகிறது: [விளக்கம்]. எனது கோரிக்கைகள் இருந்தும், பிரச்சினை தீர்க்கப்படாமல் உள்ளது. நான் [நிவாரணம்] கோருகிறேன் மற்றும் பொருத்தமான அதிகாரி தலையிடுமாறு கேட்டுக்கொள்கிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "property", "complexity": "high", "estimated_time_minutes": 45,
+    "fee_required": false, "legal_aid_available": true, "limitation_period_days": 3650,
+    "applicable_for_states": ["all"],
+    "tags": ["property", "land", "dispute", "encroachment", "title", "boundary"]
+  }
+}

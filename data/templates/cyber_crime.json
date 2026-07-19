@@ -1,0 +1,74 @@
+{
+  "template_id": "cyber_crime",
+  "version": "2.0",
+  "title": { "en": "Cyber Crime Complaint", "ta": "சைபர் குற்ற புகார்" },
+  "description": { "en": "Report cyber crimes including online fraud, identity theft, phishing, social media harassment, cyber stalking, hacking, or financial fraud to the Cyber Crime Cell under the Information Technology Act, 2000.", "ta": "இணைய மோசடி, அடையாள திருட்டு, ஃபிஷிங், சமூக ஊடக துன்புறுத்தல், சைபர் ஸ்டாக்கிங், ஹேக்கிங் அல்லது நிதி மோசடி உள்ளிட்ட சைபர் குற்றங்களை தகவல் தொழில்நுட்பச் சட்டம், 2000-ன் கீழ் சைபர் குற்ற பிரிவில் புகார் செய்யவும்." },
+  "complaint_type": "cyber_crime",
+  "authority": {
+    "name": { "en": "Cyber Crime Cell / National Cyber Crime Reporting Portal", "ta": "சைபர் குற்ற பிரிவு / தேசிய சைபர் குற்ற புகார் இணையதளம்" },
+    "department": { "en": "Home Department / Cyber Crime", "ta": "உள்துறை / சைபர் குற்றம்" },
+    "jurisdiction": { "en": "State / National Level", "ta": "மாநில / தேசிய அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Information Technology Act, 2000 — Section 66: Computer related offences",
+      "Information Technology Act, 2000 — Section 66C: Identity theft",
+      "Information Technology Act, 2000 — Section 66D: Cheating by personation using computer",
+      "Information Technology Act, 2000 — Section 67: Publishing obscene material in electronic form",
+      "Indian Penal Code, 1860 — Section 420: Cheating and dishonestly inducing delivery of property",
+      "Indian Penal Code, 1860 — Section 354D: Stalking"
+    ],
+    "ta": [
+      "தகவல் தொழில்நுட்பச் சட்டம், 2000 — பிரிவு 66: கணினி தொடர்பான குற்றங்கள்",
+      "தகவல் தொழில்நுட்பச் சட்டம், 2000 — பிரிவு 66C: அடையாள திருட்டு",
+      "தகவல் தொழில்நுட்பச் சட்டம், 2000 — பிரிவு 66D: கணினியைப் பயன்படுத்தி ஆள்மாறாட்டம் செய்து ஏமாற்றுதல்",
+      "தகவல் தொழில்நுட்பச் சட்டம், 2000 — பிரிவு 67: மின்னணு வடிவில் ஆபாசப் பொருட்களை வெளியிடுதல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 420: ஏமாற்றுதல் மற்றும் நேர்மையற்ற முறையில் சொத்தை வழங்க வைத்தல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 354D: ஸ்டாக்கிங்"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "complainant_email", "label": { "en": "Email Address", "ta": "மின்னஞ்சல் முகவரி" }, "type": "email", "validation": { "pattern": "^[\\w.-]+@[\\w.-]+\\.\\w{2,}$" } },
+    { "key": "cyber_crime_type", "label": { "en": "Type of Cyber Crime", "ta": "சைபர் குற்றத்தின் வகை" }, "type": "select", "options": ["online_fraud", "identity_theft", "phishing", "social_media_harassment", "cyber_stalking", "hacking", "financial_fraud", "online_impersonation", "data_theft", "other"], "validation": { "required": true } },
+    { "key": "incident_date", "label": { "en": "Date and Time of Incident", "ta": "சம்பவத்தின் தேதி மற்றும் நேரம்" }, "type": "datetime", "validation": { "required": true } },
+    { "key": "incident_description", "label": { "en": "Detailed Description of the Cyber Crime", "ta": "சைபர் குற்றத்தின் விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "platform_used", "label": { "en": "Platform / Website / App Used", "ta": "பயன்படுத்தப்பட்ட தளம் / வலைத்தளம் / பயன்பாடு" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "suspect_details", "label": { "en": "Known Details of Suspect (Username/Phone/Email/Account)", "ta": "சந்தேக நபர் பற்றிய அறியப்பட்ட விவரங்கள் (பயனர்பெயர்/தொலைபேசி/மின்னஞ்சல்/கணக்கு)" }, "type": "textarea", "validation": { "min_length": 5, "max_length": 2000 } }
+  ],
+  "optional_fields": [
+    { "key": "transaction_id", "label": { "en": "Transaction / Reference ID (if financial)", "ta": "பரிவர்த்தனை / குறிப்பு ஐடி (நிதி சார்ந்திருந்தால்)" }, "type": "text" },
+    { "key": "amount_lost", "label": { "en": "Amount Lost (₹)", "ta": "இழந்த தொகை (₹)" }, "type": "number" },
+    { "key": "bank_account", "label": { "en": "Bank Account Number (last 4 digits)", "ta": "வங்கி கணக்கு எண் (கடைசி 4 இலக்கங்கள்)" }, "type": "text" },
+    { "key": "social_media_profile", "label": { "en": "Social Media Profile URL", "ta": "சமூக ஊடக சுயவிவர URL" }, "type": "url" },
+    { "key": "ip_address", "label": { "en": "IP Address (if known)", "ta": "ஐபி முகவரி (தெரிந்தால்)" }, "type": "text" }
+  ],
+  "documents_required": [
+    { "key": "screenshots", "label": { "en": "Screenshots of the Incident", "ta": "சம்பவத்தின் ஸ்கிரீன்ஷாட்கள்" }, "mandatory": true },
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "bank_statement", "label": { "en": "Bank Statement (if financial fraud)", "ta": "வங்கி அறிக்கை (நிதி மோசடி என்றால்)" }, "mandatory": false },
+    { "key": "email_headers", "label": { "en": "Email Headers (if phishing)", "ta": "மின்னஞ்சல் தலைப்புகள் (ஃபிஷிங் என்றால்)" }, "mandatory": false },
+    { "key": "transaction_proof", "label": { "en": "Transaction Proof / Receipt", "ta": "பரிவர்த்தனை ஆதாரம் / ரசீது" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{complainant_phone}}": { "type": "tel", "description": { "en": "Your mobile number", "ta": "உங்கள் மொபைல் எண்" } },
+    "{{complainant_email}}": { "type": "email", "description": { "en": "Your email address", "ta": "உங்கள் மின்னஞ்சல் முகவரி" } },
+    "{{incident_description}}": { "type": "textarea", "description": { "en": "Describe the cyber crime in detail", "ta": "சைபர் குற்றத்தை விரிவாக விவரிக்கவும்" } },
+    "{{platform_used}}": { "type": "text", "description": { "en": "Website, app, or platform involved", "ta": "சம்பந்தப்பட்ட வலைத்தளம், பயன்பாடு அல்லது தளம்" } },
+    "{{suspect_details}}": { "type": "textarea", "description": { "en": "Any known details about the suspect", "ta": "சந்தேக நபர் பற்றிய அறியப்பட்ட விவரங்கள்" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], resident of [Address], do hereby lodge this complaint of cyber crime. On [Date], I was a victim of [cyber crime type] through [Platform]. The incident is described as follows: [detailed description]. The suspect is known through [suspect details]. I have attached screenshots and evidence. I request immediate investigation and action under the IT Act, 2000.",
+    "ta": "நான், [மனுதாரர் பெயர்], [முகவரி]-ல் வசிப்பவர், இந்த சைபர் குற்ற புகாரைச் சமர்ப்பிக்கிறேன். [தேதி] அன்று, நான் [தளம்] மூலம் [சைபர் குற்ற வகை]-க்கு பலியானேன். சம்பவம் பின்வருமாறு விவரிக்கப்படுகிறது: [விரிவான விளக்கம்]. சந்தேக நபர் [சந்தேக நபர் விவரங்கள்] மூலம் அறியப்படுகிறார். நான் ஸ்கிரீன்ஷாட்கள் மற்றும் ஆதாரங்களை இணைத்துள்ளேன். தகவல் தொழில்நுட்பச் சட்டம், 2000-ன் கீழ் உடனடி விசாரணை மற்றும் நடவடிக்கை கோருகிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "cyber_crime", "complexity": "medium", "estimated_time_minutes": 40,
+    "fee_required": false, "legal_aid_available": true, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["cyber", "online_fraud", "phishing", "hacking", "social_media", "identity_theft"]
+  }
+}

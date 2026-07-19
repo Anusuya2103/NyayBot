@@ -1,0 +1,75 @@
+{
+  "template_id": "police_complaint",
+  "version": "2.0",
+  "title": { "en": "Police Complaint (FIR)", "ta": "காவல் புகார் (எஃப்.ஐ.ஆர்)" },
+  "description": { "en": "File a First Information Report (FIR) with the police for cognizable offences including theft, assault, fraud, trespassing, or any criminal activity under the Code of Criminal Procedure, 1973.", "ta": "குற்றவியல் நடைமுறைச் சட்டம், 1973-ன் கீழ் திருட்டு, தாக்குதல், மோசடி, அத்துமீறல் அல்லது எந்தவொரு குற்றச் செயலுக்கும் காவல்துறையில் முதல் தகவல் அறிக்கையை (எஃப்.ஐ.ஆர்) தாக்கல் செய்யவும்." },
+  "complaint_type": "police",
+  "authority": {
+    "name": { "en": "Jurisdictional Police Station", "ta": "அதிகார வரம்புள்ள காவல் நிலையம்" },
+    "department": { "en": "Home Department / Police", "ta": "உள்துறை / காவல்துறை" },
+    "jurisdiction": { "en": "Police Station Level", "ta": "காவல் நிலைய அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Code of Criminal Procedure, 1973 — Section 154: Information in cognizable offences",
+      "Indian Penal Code, 1860 — Section 44: Injury",
+      "Indian Penal Code, 1860 — Section 378: Theft",
+      "Indian Penal Code, 1860 — Section 420: Cheating and dishonestly inducing delivery of property",
+      "Indian Penal Code, 1860 — Section 323: Punishment for voluntarily causing hurt",
+      "Indian Penal Code, 1860 — Section 506: Criminal intimidation"
+    ],
+    "ta": [
+      "குற்றவியல் நடைமுறைச் சட்டம், 1973 — பிரிவு 154: அறியக்கூடிய குற்றங்களில் தகவல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 44: காயம்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 378: திருட்டு",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 420: ஏமாற்றுதல் மற்றும் நேர்மையற்ற முறையில் சொத்தை வழங்க வைத்தல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 323: தானாக முன்வந்து காயம் ஏற்படுத்துவதற்கான தண்டனை",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 506: குற்றவியல் மிரட்டல்"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name of Complainant", "ta": "மனுதாரரின் முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "father_name", "label": { "en": "Father's / Husband's Name", "ta": "தந்தை / கணவர் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Complete Address", "ta": "முழு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "incident_date", "label": { "en": "Date and Time of Incident", "ta": "சம்பவத்தின் தேதி மற்றும் நேரம்" }, "type": "datetime", "validation": { "required": true } },
+    { "key": "incident_location", "label": { "en": "Place of Incident (with landmarks)", "ta": "சம்பவ இடம் (அடையாளங்களுடன்)" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "incident_description", "label": { "en": "Detailed Description of Incident", "ta": "சம்பவத்தின் விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "suspect_details", "label": { "en": "Known Details of Accused / Suspect", "ta": "குற்றம் சாட்டப்பட்டவர் / சந்தேக நபர் பற்றிய அறியப்பட்ட விவரங்கள்" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 2000 } },
+    { "key": "offence_type", "label": { "en": "Type of Offence (Theft/Assault/Fraud/Other)", "ta": "குற்றத்தின் வகை (திருட்டு/தாக்குதல்/மோசடி/மற்றவை)" }, "type": "select", "options": ["theft", "assault", "fraud", "trespassing", "criminal_intimidation", "cyber_crime", "missing_person", "other"], "validation": { "required": true } }
+  ],
+  "optional_fields": [
+    { "key": "witness_details", "label": { "en": "Witness Names and Contact Details", "ta": "சாட்சிகளின் பெயர்கள் மற்றும் தொடர்பு விவரங்கள்" }, "type": "textarea" },
+    { "key": "property_details", "label": { "en": "Description of Stolen/Lost Property", "ta": "திருடப்பட்ட/இழந்த சொத்தின் விளக்கம்" }, "type": "textarea" },
+    { "key": "property_value", "label": { "en": "Approximate Value of Property (₹)", "ta": "சொத்தின் தோராய மதிப்பு (₹)" }, "type": "number" },
+    { "key": "previous_complaint", "label": { "en": "Previous complaint registered? (If yes, provide details)", "ta": "முன்பு புகார் பதிவு செய்யப்பட்டதா? (ஆம் எனில், விவரங்களைத் தருக)" }, "type": "textarea" },
+    { "key": "medical_report", "label": { "en": "Medical Report (if injury involved)", "ta": "மருத்துவ அறிக்கை (காயம் ஏற்பட்டிருந்தால்)" }, "type": "file" }
+  ],
+  "documents_required": [
+    { "key": "id_proof", "label": { "en": "ID Proof (Aadhaar / Voter ID / Driving License)", "ta": "அடையாள ஆவணம் (ஆதார் / வாக்காளர் அடையாள அட்டை / ஓட்டுநர் உரிமம்)" }, "mandatory": true },
+    { "key": "address_proof", "label": { "en": "Address Proof", "ta": "முகவரி ஆதாரம்" }, "mandatory": true },
+    { "key": "incident_photos", "label": { "en": "Photographs / Videos of Incident (if available)", "ta": "சம்பவத்தின் புகைப்படங்கள் / வீடியோக்கள் (கிடைத்தால்)" }, "mandatory": false },
+    { "key": "medical_certificate", "label": { "en": "Medical Certificate (if injury)", "ta": "மருத்துவச் சான்றிதழ் (காயம் ஏற்பட்டிருந்தால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{father_name}}": { "type": "text", "description": { "en": "Father's or husband's name", "ta": "தந்தை அல்லது கணவர் பெயர்" } },
+    "{{complainant_address}}": { "type": "textarea", "description": { "en": "Your complete address", "ta": "உங்கள் முழு முகவரி" } },
+    "{{incident_date}}": { "type": "datetime", "description": { "en": "Date and time when the incident occurred", "ta": "சம்பவம் நடந்த தேதி மற்றும் நேரம்" } },
+    "{{incident_location}}": { "type": "textarea", "description": { "en": "Exact location of the incident", "ta": "சம்பவத்தின் சரியான இடம்" } },
+    "{{incident_description}}": { "type": "textarea", "description": { "en": "Describe what happened in detail", "ta": "என்ன நடந்தது என்பதை விரிவாக விவரிக்கவும்" } },
+    "{{suspect_details}}": { "type": "textarea", "description": { "en": "Any known information about the accused", "ta": "குற்றம் சாட்டப்பட்டவர் பற்றிய அறியப்பட்ட தகவல்கள்" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], S/o [Father Name], resident of [Address], do hereby lodge this complaint before the Station House Officer, [Police Station Name]. On [Date] at approximately [Time], while I was at [Location], the accused [describe accused] committed [offence type] against me. The incident is described as follows: [detailed description]. I request that immediate action be taken against the accused and an FIR be registered.",
+    "ta": "நான், [மனுதாரர் பெயர்], [தந்தை/கணவர் பெயர்] மகன்/மகள், [முகவரி]-ல் வசிப்பவர், [காவல் நிலையம்] நிலைய அதிகாரி அவர்களிடம் இந்தப் புகாரைச் சமர்ப்பிக்கிறேன். [தேதி] அன்று தோராயமாக [நேரம்] மணிக்கு, நான் [இடம்]-ல் இருந்தபோது, குற்றம் சாட்டப்பட்டவர் [விவரிக்கவும்] எனக்கு எதிராக [குற்ற வகை] செய்தார். சம்பவம் பின்வருமாறு விவரிக்கப்படுகிறது: [விரிவான விளக்கம்]. குற்றம் சாட்டப்பட்டவர் மீது உடனடி நடவடிக்கை எடுக்கப்பட்டு எஃப்.ஐ.ஆர் பதிவு செய்யப்பட வேண்டும் என்று கோருகிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "criminal", "complexity": "medium", "estimated_time_minutes": 45,
+    "fee_required": false, "legal_aid_available": true, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["police", "fir", "theft", "assault", "fraud", "criminal"]
+  }
+}

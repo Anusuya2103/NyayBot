@@ -1,0 +1,59 @@
+{
+  "template_id": "water_complaint",
+  "version": "2.0",
+  "title": { "en": "Water Supply Complaint", "ta": "நீர் வழங்கல் புகார்" },
+  "description": { "en": "File a complaint regarding water supply issues including no water supply, contaminated water, low pressure, pipeline leaks, or billing issues with the water board.", "ta": "நீர் வழங்கல் இல்லாமை, மாசுபட்ட நீர், குறைந்த அழுத்தம், குழாய் கசிவு அல்லது நீர் வாரிய கட்டண பிரச்சினைகள் உள்ளிட்ட நீர் வழங்கல் பிரச்சினைகள் தொடர்பாக புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "water",
+  "authority": {
+    "name": { "en": "Assistant Engineer / Executive Engineer (Water Board)", "ta": "உதவி பொறியாளர் / நிர்வாக பொறியாளர் (நீர் வாரியம்)" },
+    "department": { "en": "Water Supply and Sewerage Board / Municipal Corporation", "ta": "நீர் வழங்கல் மற்றும் கழிவுநீர் வாரியம் / நகராட்சி கழகம்" },
+    "jurisdiction": { "en": "Division / Zone Level", "ta": "கோட்டம் / மண்டல அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Constitution of India — Article 21: Right to clean water (implied)",
+      "Water (Prevention and Control of Pollution) Act, 1974",
+      "State Municipal Corporation Acts — Duty to provide water supply"
+    ],
+    "ta": [
+      "இந்திய அரசியலமைப்பு — சரத்து 21: தூய்மையான நீருக்கான உரிமை (உட்கிடையானது)",
+      "நீர் (மாசுபாடு தடுப்பு மற்றும் கட்டுப்பாடு) சட்டம், 1974",
+      "மாநில நகராட்சி கழக சட்டங்கள் — நீர் வழங்கும் கடமை"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Service Connection Address", "ta": "சேவை இணைப்பு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "consumer_number", "label": { "en": "Water Connection / Consumer Number", "ta": "நீர் இணைப்பு / நுகர்வோர் எண்" }, "type": "text", "validation": { "min_length": 5, "max_length": 20 } },
+    { "key": "complaint_type", "label": { "en": "Type of Issue", "ta": "பிரச்சினை வகை" }, "type": "select", "options": ["no_water_supply", "contaminated_water", "low_pressure", "pipeline_leak", "billing_issue", "new_connection", "meter_issue", "other"], "validation": { "required": true } },
+    { "key": "complaint_description", "label": { "en": "Detailed Description", "ta": "விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 5000 } }
+  ],
+  "optional_fields": [
+    { "key": "ward_number", "label": { "en": "Ward / Division Number", "ta": "வார்டு / கோட்ட எண்" }, "type": "text" },
+    { "key": "bill_amount", "label": { "en": "Bill Amount (₹)", "ta": "கட்டண தொகை (₹)" }, "type": "number" },
+    { "key": "duration", "label": { "en": "Duration of Problem (days)", "ta": "பிரச்சினையின் காலம் (நாட்கள்)" }, "type": "number" }
+  ],
+  "documents_required": [
+    { "key": "water_bill", "label": { "en": "Recent Water Bill Copy", "ta": "சமீபத்திய நீர் கட்டண நகல்" }, "mandatory": true },
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "photos", "label": { "en": "Photographs (leak/contamination)", "ta": "புகைப்படங்கள் (கசிவு/மாசு)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{consumer_number}}": { "type": "text", "description": { "en": "Your water connection number", "ta": "உங்கள் நீர் இணைப்பு எண்" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the water supply issue", "ta": "நீர் வழங்கல் பிரச்சினையை விவரிக்கவும்" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], Consumer No. [Consumer Number], residing at [Address], hereby submit this complaint regarding [complaint type]. The issue is: [description]. This problem has been ongoing for [duration] days. I request immediate action to resolve this water supply issue.",
+    "ta": "நான், [மனுதாரர் பெயர்], நுகர்வோர் எண் [நுகர்வோர் எண்], [முகவரி]-ல் வசிப்பவர், [புகார் வகை] தொடர்பாக இந்தப் புகாரைச் சமர்ப்பிக்கிறேன். பிரச்சினை: [விளக்கம்]. இந்த பிரச்சினை [காலம்] நாட்களாக தொடர்கிறது. இந்த நீர் வழங்கல் பிரச்சினையை தீர்க்க உடனடி நடவடிக்கை கோருகிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "utility", "complexity": "low", "estimated_time_minutes": 20,
+    "fee_required": false, "legal_aid_available": false, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["water", "supply", "pipeline", "contamination", "bill"]
+  }
+}

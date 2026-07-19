@@ -1,0 +1,71 @@
+{
+  "template_id": "domestic_violence",
+  "version": "2.0",
+  "title": { "en": "Domestic Violence Complaint", "ta": "குடும்ப வன்முறை புகார்" },
+  "description": { "en": "File a complaint under the Protection of Women from Domestic Violence Act, 2005 for physical, emotional, sexual, or economic abuse by a family member or partner.", "ta": "குடும்ப உறுப்பினர் அல்லது கூட்டாளியால் உடல், உணர்வுப்பூர்வமான, பாலியல் அல்லது பொருளாதார துஷ்பிரயோகத்திற்கு பெண்களுக்கு எதிரான குடும்ப வன்முறைத் தடுப்புச் சட்டம், 2005-ன் கீழ் புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "women_safety",
+  "authority": {
+    "name": { "en": "Protection Officer / Magistrate (Judicial Magistrate First Class)", "ta": "பாதுகாப்பு அதிகாரி / நீதவான் (முதல் வகுப்பு நீதித்துறை நீதவான்)" },
+    "department": { "en": "Women and Child Development / Social Welfare", "ta": "மகளிர் மற்றும் குழந்தைகள் மேம்பாடு / சமூக நலத்துறை" },
+    "jurisdiction": { "en": "District Level", "ta": "மாவட்ட அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Protection of Women from Domestic Violence Act, 2005 — Section 3: Definition of domestic violence",
+      "Protection of Women from Domestic Violence Act, 2005 — Section 12: Application to Magistrate",
+      "Protection of Women from Domestic Violence Act, 2005 — Section 17: Right to reside in shared household",
+      "Protection of Women from Domestic Violence Act, 2005 — Section 18: Protection orders",
+      "Indian Penal Code, 1860 — Section 498A: Cruelty by husband or relatives"
+    ],
+    "ta": [
+      "பெண்களுக்கு எதிரான குடும்ப வன்முறைத் தடுப்புச் சட்டம், 2005 — பிரிவு 3: குடும்ப வன்முறையின் வரையறை",
+      "பெண்களுக்கு எதிரான குடும்ப வன்முறைத் தடுப்புச் சட்டம், 2005 — பிரிவு 12: நீதவானுக்கு விண்ணப்பம்",
+      "பெண்களுக்கு எதிரான குடும்ப வன்முறைத் தடுப்புச் சட்டம், 2005 — பிரிவு 17: கூட்டு குடியிருப்பில் வசிக்கும் உரிமை",
+      "பெண்களுக்கு எதிரான குடும்ப வன்முறைத் தடுப்புச் சட்டம், 2005 — பிரிவு 18: பாதுகாப்பு உத்தரவுகள்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 498A: கணவர் அல்லது உறவினர்களால் கொடுமை"
+    ]
+  },
+  "required_fields": [
+    { "key": "applicant_name", "label": { "en": "Full Name of Aggrieved Person", "ta": "பாதிக்கப்பட்ட நபரின் முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "applicant_address", "label": { "en": "Complete Address of Aggrieved Person", "ta": "பாதிக்கப்பட்ட நபரின் முழு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "applicant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "respondent_name", "label": { "en": "Name of Respondent (Abuser)", "ta": "பதிலளிப்பவர் (துஷ்பிரயோகம் செய்பவர்) பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "relationship", "label": { "en": "Relationship with Respondent", "ta": "பதிலளிப்பவருடனான உறவு" }, "type": "select", "options": ["husband", "father_in_law", "mother_in_law", "brother_in_law", "partner", "live_in_partner", "other_family_member"], "validation": { "required": true } },
+    { "key": "marriage_date", "label": { "en": "Date of Marriage / Relationship Start", "ta": "திருமண / உறவு தொடங்கிய தேதி" }, "type": "date", "validation": { "required": true } },
+    { "key": "incident_description", "label": { "en": "Detailed Description of Violence / Abuse", "ta": "வன்முறை / துஷ்பிரயோகத்தின் விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "relief_sought", "label": { "en": "Type of Relief Sought", "ta": "கோரப்படும் நிவாரணத்தின் வகை" }, "type": "multiselect", "options": ["protection_order", "residence_order", "monetary_compensation", "custody_order", "maintenance"], "validation": { "required": true } }
+  ],
+  "optional_fields": [
+    { "key": "children_details", "label": { "en": "Details of Children (if any)", "ta": "குழந்தைகளின் விவரங்கள் (இருந்தால்)" }, "type": "textarea" },
+    { "key": "previous_complaints", "label": { "en": "Details of Previous Complaints / Police Calls", "ta": "முந்தைய புகார்கள் / காவல் அழைப்புகளின் விவரங்கள்" }, "type": "textarea" },
+    { "key": "medical_treatment", "label": { "en": "Medical Treatment Received", "ta": "பெற்ற மருத்துவ சிகிச்சை" }, "type": "textarea" },
+    { "key": "financial_dependency", "label": { "en": "Financial Dependency Details", "ta": "நிதி சார்பு விவரங்கள்" }, "type": "textarea" },
+    { "key": "dowry_details", "label": { "en": "Dowry / Streedhan Details", "ta": "வரதட்சணை / ஸ்திரீதன விவரங்கள்" }, "type": "textarea" }
+  ],
+  "documents_required": [
+    { "key": "id_proof", "label": { "en": "ID Proof of Applicant", "ta": "விண்ணப்பதாரரின் அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "marriage_certificate", "label": { "en": "Marriage Certificate / Proof of Relationship", "ta": "திருமண சான்றிதழ் / உறவுக்கான ஆதாரம்" }, "mandatory": true },
+    { "key": "medical_records", "label": { "en": "Medical Records / Injury Reports", "ta": "மருத்துவ பதிவுகள் / காய அறிக்கைகள்" }, "mandatory": false },
+    { "key": "photographs", "label": { "en": "Photographs of Injuries", "ta": "காயங்களின் புகைப்படங்கள்" }, "mandatory": false },
+    { "key": "bank_statements", "label": { "en": "Bank Statements (if economic abuse)", "ta": "வங்கி அறிக்கைகள் (பொருளாதார துஷ்பிரயோகம் என்றால்)" }, "mandatory": false },
+    { "key": "communication_proof", "label": { "en": "Proof of Communication (Messages/Emails)", "ta": "தொடர்பு ஆதாரம் (செய்திகள்/மின்னஞ்சல்கள்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{applicant_name}}": { "type": "text", "description": { "en": "Your name", "ta": "உங்கள் பெயர்" } },
+    "{{respondent_name}}": { "type": "text", "description": { "en": "Name of the person who caused the abuse", "ta": "துஷ்பிரயோகம் செய்த நபரின் பெயர்" } },
+    "{{relationship}}": { "type": "text", "description": { "en": "Your relationship with the respondent", "ta": "பதிலளிப்பவருடனான உங்கள் உறவு" } },
+    "{{incident_description}}": { "type": "textarea", "description": { "en": "Describe the abuse in detail with dates", "ta": "தேதிகளுடன் துஷ்பிரயோகத்தை விரிவாக விவரிக்கவும்" } }
+  },
+  "sample_text": {
+    "en": "I, [Applicant Name], daughter of [Father Name], resident of [Address], hereby submit this application under Section 12 of the Protection of Women from Domestic Violence Act, 2005. I am legally married to [Respondent Name] since [Marriage Date]. I have been subjected to [type of violence] by the respondent. The details are as follows: [description]. I seek relief in the form of [relief sought]. I request the Honourable Court to pass appropriate orders for my protection.",
+    "ta": "நான், [விண்ணப்பதாரர் பெயர்], [தந்தை பெயர்] மகள், [முகவரி]-ல் வசிப்பவர், பெண்களுக்கு எதிரான குடும்ப வன்முறைத் தடுப்புச் சட்டம், 2005-ன் பிரிவு 12-ன் கீழ் இந்த விண்ணப்பத்தைச் சமர்ப்பிக்கிறேன். நான் [திருமண தேதி] முதல் [பதிலளிப்பவர் பெயர்]-ஐ சட்டப்பூர்வமாக திருமணம் செய்துள்ளேன். பதிலளிப்பவரால் நான் [வன்முறை வகை]-க்கு ஆளாக்கப்பட்டுள்ளேன். விவரங்கள் பின்வருமாறு: [விளக்கம்]. நான் [கோரப்படும் நிவாரணம்] வடிவில் நிவாரணம் கோருகிறேன். எனது பாதுகாப்பிற்கு பொருத்தமான உத்தரவுகளை பிறப்பிக்க கண்ணியமான நீதிமன்றத்தை கேட்டுக்கொள்கிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "women_safety", "complexity": "high", "estimated_time_minutes": 60,
+    "fee_required": false, "confidential": true, "legal_aid_available": true, "limitation_period_days": 0,
+    "sensitive": true, "applicable_for_states": ["all"],
+    "tags": ["domestic_violence", "women", "protection", "abuse", "dowry"]
+  }
+}

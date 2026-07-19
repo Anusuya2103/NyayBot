@@ -1,0 +1,63 @@
+{
+  "template_id": "electricity_complaint",
+  "version": "2.0",
+  "title": { "en": "Electricity Complaint", "ta": "மின்சார புகார்" },
+  "description": { "en": "File a complaint regarding electricity issues including power outages, faulty meters, high bills, connection delays, transformer issues, or electrocution hazards.", "ta": "மின் தடை, குறைபாடுள்ள மீட்டர்கள், அதிக மின்கட்டணம், இணைப்பு தாமதங்கள், டிரான்ஸ்பார்மர் பிரச்சினைகள் அல்லது மின்சாரம் தாக்கும் அபாயங்கள் உள்ளிட்ட மின்சார பிரச்சினைகள் தொடர்பாக புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "electricity",
+  "authority": {
+    "name": { "en": "Assistant Engineer / Junior Engineer (EB Office)", "ta": "உதவி பொறியாளர் / இளநிலை பொறியாளர் (மின் வாரிய அலுவலகம்)" },
+    "department": { "en": "Electricity Board / Power Distribution Company", "ta": "மின்வாரியம் / மின் விநியோக நிறுவனம்" },
+    "jurisdiction": { "en": "Circle / Division Level", "ta": "வட்டம் / கோட்ட அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Electricity Act, 2003 — Section 42: Duties of distribution licensees",
+      "Electricity Act, 2003 — Section 43: Duty to supply electricity",
+      "Electricity Act, 2003 — Section 56: Disconnection of supply",
+      "Electricity Act, 2003 — Section 135: Theft of electricity"
+    ],
+    "ta": [
+      "மின்சார சட்டம், 2003 — பிரிவு 42: விநியோக உரிமதாரர்களின் கடமைகள்",
+      "மின்சார சட்டம், 2003 — பிரிவு 43: மின்சாரம் வழங்கும் கடமை",
+      "மின்சார சட்டம், 2003 — பிரிவு 56: விநியோகத்தை துண்டித்தல்",
+      "மின்சார சட்டம், 2003 — பிரிவு 135: மின்சார திருட்டு"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Service Connection Address", "ta": "சேவை இணைப்பு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "consumer_number", "label": { "en": "Consumer / Account Number", "ta": "நுகர்வோர் / கணக்கு எண்" }, "type": "text", "validation": { "min_length": 5, "max_length": 20 } },
+    { "key": "complaint_type", "label": { "en": "Type of Issue", "ta": "பிரச்சினை வகை" }, "type": "select", "options": ["power_outage", "faulty_meter", "high_bill", "connection_delay", "transformer_issue", "voltage_fluctuation", "electrocution_hazard", "new_connection", "other"], "validation": { "required": true } },
+    { "key": "complaint_description", "label": { "en": "Detailed Description of Problem", "ta": "பிரச்சினையின் விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 5000 } }
+  ],
+  "optional_fields": [
+    { "key": "meter_number", "label": { "en": "Meter Number", "ta": "மீட்டர் எண்" }, "type": "text" },
+    { "key": "bill_amount", "label": { "en": "Bill Amount (₹)", "ta": "மின்கட்டண தொகை (₹)" }, "type": "number" },
+    { "key": "bill_month", "label": { "en": "Billing Month", "ta": "கட்டண மாதம்" }, "type": "month" },
+    { "key": "previous_complaint_number", "label": { "en": "Previous Complaint Reference Number", "ta": "முந்தைய புகார் குறிப்பு எண்" }, "type": "text" },
+    { "key": "pole_transformer_number", "label": { "en": "Pole / Transformer Number", "ta": "கம்பம் / டிரான்ஸ்பார்மர் எண்" }, "type": "text" }
+  ],
+  "documents_required": [
+    { "key": "electricity_bill", "label": { "en": "Recent Electricity Bill Copy", "ta": "சமீபத்திய மின்கட்டண நகல்" }, "mandatory": true },
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "photos", "label": { "en": "Photographs of Issue (if applicable)", "ta": "பிரச்சினையின் புகைப்படங்கள் (பொருந்தினால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{consumer_number}}": { "type": "text", "description": { "en": "Your EB consumer number", "ta": "உங்கள் மின் வாரிய நுகர்வோர் எண்" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the electrical issue", "ta": "மின்சார பிரச்சினையை விவரிக்கவும்" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], Consumer No. [Consumer Number], residing at [Address], hereby submit this complaint regarding [complaint type]. The issue is: [description]. Despite reporting this issue on [date], no action has been taken. I request immediate resolution of this matter.",
+    "ta": "நான், [மனுதாரர் பெயர்], நுகர்வோர் எண் [நுகர்வோர் எண்], [முகவரி]-ல் வசிப்பவர், [புகார் வகை] தொடர்பாக இந்தப் புகாரைச் சமர்ப்பிக்கிறேன். பிரச்சினை: [விளக்கம்]. [தேதி] அன்று இதைப் புகாரளித்தும், எந்த நடவடிக்கையும் எடுக்கப்படவில்லை. இந்த விஷயத்தில் உடனடி தீர்வு கோருகிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "utility", "complexity": "low", "estimated_time_minutes": 20,
+    "fee_required": false, "legal_aid_available": false, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["electricity", "power", "eb", "bill", "meter", "outage"]
+  }
+}

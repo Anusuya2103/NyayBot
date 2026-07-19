@@ -1,0 +1,69 @@
+{
+  "template_id": "women_safety",
+  "version": "2.0",
+  "title": { "en": "Women Safety Complaint", "ta": "பெண்கள் பாதுகாப்பு புகார்" },
+  "description": { "en": "File a complaint regarding sexual harassment, eve-teasing, stalking, acid attack, or any crime against women under the Indian Penal Code and relevant special laws.", "ta": "பாலியல் துன்புறுத்தல், ஈவ் டீசிங், ஸ்டாக்கிங், அமிலத் தாக்குதல் அல்லது பெண்களுக்கு எதிரான எந்தவொரு குற்றம் தொடர்பாக இந்திய தண்டனைச் சட்டம் மற்றும் தொடர்புடைய சிறப்புச் சட்டங்களின் கீழ் புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "women_safety",
+  "authority": {
+    "name": { "en": "Women Police Station / Mahila Court", "ta": "மகளிர் காவல் நிலையம் / மகளிர் நீதிமன்றம்" },
+    "department": { "en": "Home Department / Women and Child Development", "ta": "உள்துறை / மகளிர் மற்றும் குழந்தைகள் மேம்பாடு" },
+    "jurisdiction": { "en": "District / State Level", "ta": "மாவட்ட / மாநில அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Indian Penal Code, 1860 — Section 354: Assault or criminal force to woman with intent to outrage her modesty",
+      "Indian Penal Code, 1860 — Section 354A: Sexual harassment",
+      "Indian Penal Code, 1860 — Section 354D: Stalking",
+      "Indian Penal Code, 1860 — Section 326A: Acid attack",
+      "Indian Penal Code, 1860 — Section 509: Word, gesture or act intended to insult the modesty of a woman",
+      "Sexual Harassment of Women at Workplace Act, 2013"
+    ],
+    "ta": [
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 354: பெண்ணின் கற்பை அவமதிக்கும் நோக்கில் தாக்குதல் அல்லது குற்றவியல் சக்தி",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 354A: பாலியல் துன்புறுத்தல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 354D: ஸ்டாக்கிங்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 326A: அமிலத் தாக்குதல்",
+      "இந்திய தண்டனைச் சட்டம், 1860 — பிரிவு 509: பெண்ணின் கற்பை அவமதிக்கும் நோக்கிலான வார்த்தை, சைகை அல்லது செயல்",
+      "பணியிடத்தில் பெண்களுக்கு எதிரான பாலியல் துன்புறுத்தல் சட்டம், 2013"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name (can use initials for privacy)", "ta": "முழுப் பெயர் (தனியுரிமைக்காக முதலெழுத்துகளைப் பயன்படுத்தலாம்)" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Address", "ta": "முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "incident_date", "label": { "en": "Date and Time of Incident", "ta": "சம்பவத்தின் தேதி மற்றும் நேரம்" }, "type": "datetime", "validation": { "required": true } },
+    { "key": "incident_location", "label": { "en": "Place of Incident", "ta": "சம்பவ இடம்" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "offence_type", "label": { "en": "Type of Offence", "ta": "குற்றத்தின் வகை" }, "type": "select", "options": ["sexual_harassment", "eve_teasing", "stalking", "acid_attack", "assault", "workplace_harassment", "cyber_harassment", "other"], "validation": { "required": true } },
+    { "key": "incident_description", "label": { "en": "Detailed Description of Incident", "ta": "சம்பவத்தின் விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 50, "max_length": 10000 } },
+    { "key": "suspect_details", "label": { "en": "Known Details of Accused", "ta": "குற்றம் சாட்டப்பட்டவர் பற்றிய அறியப்பட்ட விவரங்கள்" }, "type": "textarea", "validation": { "min_length": 5, "max_length": 2000 } }
+  ],
+  "optional_fields": [
+    { "key": "witness_details", "label": { "en": "Witness Details", "ta": "சாட்சி விவரங்கள்" }, "type": "textarea" },
+    { "key": "medical_report", "label": { "en": "Medical Report (if applicable)", "ta": "மருத்துவ அறிக்கை (பொருந்தினால்)" }, "type": "file" },
+    { "key": "previous_complaints", "label": { "en": "Previous Complaints (if any)", "ta": "முந்தைய புகார்கள் (ஏதேனும் இருந்தால்)" }, "type": "textarea" },
+    { "key": "protection_needed", "label": { "en": "Do you need immediate protection?", "ta": "உங்களுக்கு உடனடி பாதுகாப்பு தேவையா?" }, "type": "boolean" }
+  ],
+  "documents_required": [
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "medical_certificate", "label": { "en": "Medical Certificate (if injury)", "ta": "மருத்துவச் சான்றிதழ் (காயம் ஏற்பட்டிருந்தால்)" }, "mandatory": false },
+    { "key": "photos_videos", "label": { "en": "Photographs / Videos of Incident", "ta": "சம்பவத்தின் புகைப்படங்கள் / வீடியோக்கள்" }, "mandatory": false },
+    { "key": "communication_proof", "label": { "en": "Proof of Harassment (Messages/Calls)", "ta": "துன்புறுத்தலுக்கான ஆதாரம் (செய்திகள்/அழைப்புகள்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your name (initials acceptable)", "ta": "உங்கள் பெயர் (முதலெழுத்துகள் ஏற்கத்தக்கவை)" } },
+    "{{incident_description}}": { "type": "textarea", "description": { "en": "Describe the incident in detail", "ta": "சம்பவத்தை விரிவாக விவரிக்கவும்" } },
+    "{{suspect_details}}": { "type": "textarea", "description": { "en": "Any known information about the accused", "ta": "குற்றம் சாட்டப்பட்டவர் பற்றிய அறியப்பட்ட தகவல்கள்" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], resident of [Address], do hereby lodge this complaint against [Suspect Name/Description]. On [Date] at approximately [Time], at [Location], the accused committed [offence type] against me. The details are: [description]. I request immediate action and protection under the relevant provisions of law.",
+    "ta": "நான், [மனுதாரர் பெயர்], [முகவரி]-ல் வசிப்பவர், [சந்தேக நபர் பெயர்/விளக்கம்]-க்கு எதிராக இந்தப் புகாரைச் சமர்ப்பிக்கிறேன். [தேதி] அன்று தோராயமாக [நேரம்] மணிக்கு, [இடம்]-ல், குற்றம் சாட்டப்பட்டவர் எனக்கு எதிராக [குற்ற வகை] செய்தார். விவரங்கள்: [விளக்கம்]. உடனடி நடவடிக்கை மற்றும் சட்டத்தின் பொருந்தும் பிரிவுகளின் கீழ் பாதுகாப்பு கோருகிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "women_safety", "complexity": "high", "estimated_time_minutes": 40,
+    "fee_required": false, "confidential": true, "sensitive": true, "legal_aid_available": true,
+    "limitation_period_days": 0, "applicable_for_states": ["all"],
+    "tags": ["women", "safety", "harassment", "stalking", "assault", "acid_attack"]
+  }
+}

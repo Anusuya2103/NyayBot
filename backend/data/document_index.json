@@ -1,0 +1,261 @@
+[
+  {
+    "category": "banking",
+    "filename": "RBI Customer Charter.json",
+    "title": "RBI Customer Charter",
+    "sections": 5,
+    "path": "data\\banking\\RBI Customer Charter.json"
+  },
+  {
+    "category": "banking",
+    "filename": "RBI Ombudsman Scheme.json",
+    "title": "of the Banking Regulation Act, 1949",
+    "sections": 10,
+    "path": "data\\banking\\RBI Ombudsman Scheme.json"
+  },
+  {
+    "category": "constitution",
+    "filename": "Constitution of India - English.json",
+    "title": "in India as defined in the Government of India Act, 1935",
+    "sections": 20,
+    "path": "data\\constitution\\Constitution of India - English.json"
+  },
+  {
+    "category": "constitution",
+    "filename": "Constitution of India - Tamil.json",
+    "title": "India as defined in the Government of India Act, 1935",
+    "sections": 20,
+    "path": "data\\constitution\\Constitution of India - Tamil.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Consumer Protection (Consumer Commission Procedure) Regulations, 2020.json",
+    "title": "of the Consumer Protection Act, 2019",
+    "sections": 13,
+    "path": "data\\consumer\\Consumer Protection (Consumer Commission Procedure) Regulations, 2020.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Consumer Protection (Direct Selling) Rules, 2021.json",
+    "title": "of the Consumer Protection Act, 2019",
+    "sections": 13,
+    "path": "data\\consumer\\Consumer Protection (Direct Selling) Rules, 2021.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Consumer Protection (E-Commerce) Rules, 2020.json",
+    "title": "of the Consumer Protection Act, 2019",
+    "sections": 13,
+    "path": "data\\consumer\\Consumer Protection (E-Commerce) Rules, 2020.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Consumer Protection (General) Rules, 2020.json",
+    "title": "Protection Act, 2019",
+    "sections": 2,
+    "path": "data\\consumer\\Consumer Protection (General) Rules, 2020.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Consumer Protection (Mediation) Rules, 2020.json",
+    "title": "Protection Act, 2019",
+    "sections": 12,
+    "path": "data\\consumer\\Consumer Protection (Mediation) Rules, 2020.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Consumer Protection Act, 2019.json",
+    "title": "THE CONSUMER PROTECTION Act, 2019",
+    "sections": 20,
+    "path": "data\\consumer\\Consumer Protection Act, 2019.json"
+  },
+  {
+    "category": "consumer",
+    "filename": "Guidelines for Prevention and Regulation of Dark Patterns, 2023.json",
+    "title": "of the Consumer Protection Act, 2019",
+    "sections": 10,
+    "path": "data\\consumer\\Guidelines for Prevention and Regulation of Dark Patterns, 2023.json"
+  },
+  {
+    "category": "criminal",
+    "filename": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023.json",
+    "title": "Trespass Act, 1871",
+    "sections": 15,
+    "path": "data\\criminal\\Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023.json"
+  },
+  {
+    "category": "criminal",
+    "filename": "Bharatiya Nyaya Sanhita (BNS), 2023.json",
+    "title": "the General Clauses Act, 1897",
+    "sections": 18,
+    "path": "data\\criminal\\Bharatiya Nyaya Sanhita (BNS), 2023.json"
+  },
+  {
+    "category": "criminal",
+    "filename": "Bharatiya Sakshya Adhiniyam (BSA), 2023.json",
+    "title": "Technology Act, 2000",
+    "sections": 20,
+    "path": "data\\criminal\\Bharatiya Sakshya Adhiniyam (BSA), 2023.json"
+  },
+  {
+    "category": "cyber",
+    "filename": "Digital Personal Data Protection Act, 2023.json",
+    "title": "THE DIGITAL PERSONAL DATA PROTECTION Act, 2023",
+    "sections": 17,
+    "path": "data\\cyber\\Digital Personal Data Protection Act, 2023.json"
+  },
+  {
+    "category": "cyber",
+    "filename": "Information Technology Act, 2000.json",
+    "title": "THE INFORMATION TECHNOLOGY Act, 2000",
+    "sections": 19,
+    "path": "data\\cyber\\Information Technology Act, 2000.json"
+  },
+  {
+    "category": "environment",
+    "filename": "Air Act.json",
+    "title": "authority in charge of registration of motor vehicles under the Motor Vehicles Act, 1939",
+    "sections": 18,
+    "path": "data\\environment\\Air Act.json"
+  },
+  {
+    "category": "environment",
+    "filename": "Environment Protection Act.json",
+    "title": "the National Green Tribunal Act, 2010",
+    "sections": 19,
+    "path": "data\\environment\\Environment Protection Act.json"
+  },
+  {
+    "category": "environment",
+    "filename": "Water Act.json",
+    "title": "Amendment Act, 1988",
+    "sections": 19,
+    "path": "data\\environment\\Water Act.json"
+  },
+  {
+    "category": "guides",
+    "filename": "How to file an FIR.json",
+    "title": "and The Indian Evidence Act, 1872",
+    "sections": 3,
+    "path": "data\\guides\\How to file an FIR.json"
+  },
+  {
+    "category": "guides",
+    "filename": "RTI User Guide.json",
+    "title": "As per RTI Act",
+    "sections": 11,
+    "path": "data\\guides\\RTI User Guide.json"
+  },
+  {
+    "category": "labour",
+    "filename": "Code on Social Security, 2020.json",
+    "title": "of the Companies Act, 2013",
+    "sections": 17,
+    "path": "data\\labour\\Code on Social Security, 2020.json"
+  },
+  {
+    "category": "labour",
+    "filename": "Code on Wages, 2019.json",
+    "title": "of the Companies Act, 2013",
+    "sections": 17,
+    "path": "data\\labour\\Code on Wages, 2019.json"
+  },
+  {
+    "category": "labour",
+    "filename": "Industrial Relations Code, 2020.json",
+    "title": "Regulation Act, 1949",
+    "sections": 20,
+    "path": "data\\labour\\Industrial Relations Code, 2020.json"
+  },
+  {
+    "category": "labour",
+    "filename": "Occupational Safety, Health and Working Conditions Code, 2020.json",
+    "title": "Banking Regulation Act, 1949",
+    "sections": 20,
+    "path": "data\\labour\\Occupational Safety, Health and Working Conditions Code, 2020.json"
+  },
+  {
+    "category": "motor_vehicles",
+    "filename": "Central Motor Vehicle Rules.json",
+    "title": "means the Motor Vehicles Act, 1988",
+    "sections": 20,
+    "path": "data\\motor_vehicles\\Central Motor Vehicle Rules.json"
+  },
+  {
+    "category": "motor_vehicles",
+    "filename": "Motor Vehicles Act, 1988.json",
+    "title": "THE MOTOR VEHICLES Act, 1988",
+    "sections": 17,
+    "path": "data\\motor_vehicles\\Motor Vehicles Act, 1988.json"
+  },
+  {
+    "category": "property",
+    "filename": "Indian Stamp Act.json",
+    "title": "THE INDIAN STAMP Act, 1899",
+    "sections": 20,
+    "path": "data\\property\\Indian Stamp Act.json"
+  },
+  {
+    "category": "property",
+    "filename": "Registration Act.json",
+    "title": "THE REGISTRATION Act, 1908",
+    "sections": 17,
+    "path": "data\\property\\Registration Act.json"
+  },
+  {
+    "category": "property",
+    "filename": "Transfer of Property Act.json",
+    "title": "THE TRANSFER OF PROPERTY Act, 1882",
+    "sections": 19,
+    "path": "data\\property\\Transfer of Property Act.json"
+  },
+  {
+    "category": "rti",
+    "filename": "Right to Information Act, 2005.json",
+    "title": "The Right to Information Act, 2005",
+    "sections": 19,
+    "path": "data\\rti\\Right to Information Act, 2005.json"
+  },
+  {
+    "category": "rti",
+    "filename": "RTI Rules.json",
+    "title": "of the Right to Information Act, 2005",
+    "sections": 6,
+    "path": "data\\rti\\RTI Rules.json"
+  },
+  {
+    "category": "women_children",
+    "filename": "Dowry Prohibition Act.json",
+    "title": "THE DOWRY PROHIBITION Act, 1961",
+    "sections": 13,
+    "path": "data\\women_children\\Dowry Prohibition Act.json"
+  },
+  {
+    "category": "women_children",
+    "filename": "Juvenile Justice Act.json",
+    "title": "Protection of Child Rights Act, 2005",
+    "sections": 18,
+    "path": "data\\women_children\\Juvenile Justice Act.json"
+  },
+  {
+    "category": "women_children",
+    "filename": "POCSO Act.json",
+    "title": "THE PROTECTION OF CHILDREN FROM SEXUAL OFFENCES Act, 2012",
+    "sections": 14,
+    "path": "data\\women_children\\POCSO Act.json"
+  },
+  {
+    "category": "women_children",
+    "filename": "Protection of Women from Domestic Violence Act, 2005.json",
+    "title": "THE PROTECTION OF WOMEN FROM DOMESTIC VIOLENCE Act, 2005",
+    "sections": 17,
+    "path": "data\\women_children\\Protection of Women from Domestic Violence Act, 2005.json"
+  },
+  {
+    "category": "women_children",
+    "filename": "Sexual Harassment of Women at Workplace Act, 2013.json",
+    "title": "Notwithstanding anything contained in the Right to Information Act, 2005",
+    "sections": 20,
+    "path": "data\\women_children\\Sexual Harassment of Women at Workplace Act, 2013.json"
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "template_id": "consumer_complaint",
+  "version": "2.0",
+  "title": {
+    "en": "Consumer Complaint",
+    "ta": "நுகர்வோர் புகார்"
+  },
+  "description": {
+    "en": "File a complaint against a seller or service provider for defective products, poor services, unfair trade practices, or overcharging under the Consumer Protection Act, 2019.",
+    "ta": "குறைபாடுள்ள பொருட்கள், மோசமான சேவைகள், நியாயமற்ற வர்த்தக நடைமுறைகள் அல்லது அதிக கட்டணம் வசூலித்தல் ஆகியவற்றுக்கு எதிராக நுகர்வோர் பாதுகாப்புச் சட்டம், 2019-ன் கீழ் புகார் தாக்கல் செய்யவும்."
+  },
+  "complaint_type": "consumer",
+  "authority": {
+    "name": {
+      "en": "District Consumer Disputes Redressal Commission (DCDRC)",
+      "ta": "மாவட்ட நுகர்வோர் குறைபாடு நிவர்த்தி ஆணையம் (DCDRC)"
+    },
+    "department": {
+      "en": "Consumer Affairs",
+      "ta": "நுகர்வோர் விவகாரங்கள்"
+    },
+    "jurisdiction": {
+      "en": "District Level",
+      "ta": "மாவட்ட அளவில்"
+    }
+  },
+  "legal_sections": {
+    "en": [
+      "Consumer Protection Act, 2019 — Section 2(1)(o): Deficiency in service",
+      "Consumer Protection Act, 2019 — Section 2(1)(r): Unfair trade practice",
+      "Consumer Protection Act, 2019 — Section 35: Filing of complaints before District Forum",
+      "Consumer Protection (E-Commerce) Rules, 2020"
+    ],
+    "ta": [
+      "நுகர்வோர் பாதுகாப்புச் சட்டம், 2019 — பிரிவு 2(1)(o): சேவையில் குறைபாடு",
+      "நுகர்வோர் பாதுகாப்புச் சட்டம், 2019 — பிரிவு 2(1)(r): நியாயமற்ற வர்த்தக நடைமுறை",
+      "நுகர்வோர் பாதுகாப்புச் சட்டம், 2019 — பிரிவு 35: மாவட்ட மன்றத்தில் புகார் தாக்கல் செய்தல்",
+      "நுகர்வோர் பாதுகாப்பு (இ-காமர்ஸ்) விதிகள், 2020"
+    ]
+  },
+  "required_fields": [
+    {
+      "key": "complainant_name",
+      "label": { "en": "Full Name of Complainant", "ta": "மனுதாரரின் முழுப் பெயர்" },
+      "type": "text",
+      "validation": { "min_length": 2, "max_length": 255, "pattern": "^[a-zA-Z\\s]+$" }
+    },
+    {
+      "key": "complainant_address",
+      "label": { "en": "Complete Address with PIN Code", "ta": "அஞ்சல் குறியீட்டுடன் கூடிய முழு முகவரி" },
+      "type": "textarea",
+      "validation": { "min_length": 10, "max_length": 500 }
+    },
+    {
+      "key": "complainant_phone",
+      "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" },
+      "type": "tel",
+      "validation": { "pattern": "^[6-9]\\d{9}$", "error_message": { "en": "Enter a valid 10-digit Indian mobile number", "ta": "சரியான 10 இலக்க இந்திய மொபைல் எண்ணை உள்ளிடவும்" } }
+    },
+    {
+      "key": "complainant_email",
+      "label": { "en": "Email Address", "ta": "மின்னஞ்சல் முகவரி" },
+      "type": "email",
+      "validation": { "pattern": "^[\\w.-]+@[\\w.-]+\\.\\w{2,}$" }
+    },
+    {
+      "key": "opponent_name",
+      "label": { "en": "Name of Opposite Party (Seller/Service Provider)", "ta": "எதிர்க்கட்சியின் பெயர் (விற்பனையாளர்/சேவை வழங்குநர்)" },
+      "type": "text",
+      "validation": { "min_length": 2, "max_length": 255 }
+    },
+    {
+      "key": "opponent_address",
+      "label": { "en": "Address of Opposite Party", "ta": "எதிர்க்கட்சியின் முகவரி" },
+      "type": "textarea",
+      "validation": { "min_length": 10, "max_length": 500 }
+    },
+    {
+      "key": "incident_date",
+      "label": { "en": "Date of Purchase / Service Availed", "ta": "வாங்கிய / சேவை பெற்ற தேதி" },
+      "type": "date",
+      "validation": { "required": true }
+    },
+    {
+      "key": "complaint_description",
+      "label": { "en": "Detailed Description of Complaint", "ta": "புகாரின் விரிவான விளக்கம்" },
+      "type": "textarea",
+      "validation": { "min_length": 50, "max_length": 5000 }
+    },
+    {
+      "key": "relief_sought",
+      "label": { "en": "Relief / Compensation Sought", "ta": "கோரப்படும் நிவாரணம் / இழப்பீடு" },
+      "type": "textarea",
+      "validation": { "min_length": 20, "max_length": 2000 }
+    }
+  ],
+  "optional_fields": [
+    {
+      "key": "bill_number",
+      "label": { "en": "Bill / Invoice Number", "ta": "பில் / விலைப்பட்டியல் எண்" },
+      "type": "text"
+    },
+    {
+      "key": "bill_amount",
+      "label": { "en": "Amount Paid (₹)", "ta": "செலுத்தப்பட்ட தொகை (₹)" },
+      "type": "number",
+      "validation": { "min": 1, "max": 100000000 }
+    },
+    {
+      "key": "warranty_details",
+      "label": { "en": "Warranty / Guarantee Details", "ta": "உத்தரவாதம் / உறுதிமொழி விவரங்கள்" },
+      "type": "textarea"
+    },
+    {
+      "key": "complaint_registered_earlier",
+      "label": { "en": "Previously registered with seller? Provide details", "ta": "முன்பு விற்பனையாளரிடம் பதிவு செய்யப்பட்டதா? விவரங்களைத் தருக" },
+      "type": "textarea"
+    }
+  ],
+  "documents_required": [
+    { "key": "bill_invoice", "label": { "en": "Original Bill / Invoice / Receipt", "ta": "அசல் பில் / விலைப்பட்டியல் / ரசீது" }, "mandatory": true },
+    { "key": "warranty_card", "label": { "en": "Warranty / Guarantee Card (if applicable)", "ta": "உத்தரவாதம் / உறுதிமொழி அட்டை (பொருந்தினால்)" }, "mandatory": false },
+    { "key": "id_proof", "label": { "en": "Copy of ID Proof (Aadhaar / Voter ID / Passport)", "ta": "அடையாள ஆவணத்தின் நகல் (ஆதார் / வாக்காளர் அடையாள அட்டை / கடவுச்சீட்டு)" }, "mandatory": true },
+    { "key": "correspondence", "label": { "en": "Copies of all correspondence with seller", "ta": "விற்பனையாளருடனான அனைத்து கடிதப் போக்குவரத்துகளின் நகல்கள்" }, "mandatory": false },
+    { "key": "photos", "label": { "en": "Photographs of defective product (if applicable)", "ta": "குறைபாடுள்ள பொருளின் புகைப்படங்கள் (பொருந்தினால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name as per ID proof", "ta": "அடையாள ஆவணத்தின்படி உங்கள் முழுப் பெயர்" } },
+    "{{complainant_address}}": { "type": "textarea", "description": { "en": "Your complete residential address", "ta": "உங்கள் முழு குடியிருப்பு முகவரி" } },
+    "{{complainant_phone}}": { "type": "tel", "description": { "en": "Your 10-digit mobile number", "ta": "உங்கள் 10 இலக்க மொபைல் எண்" } },
+    "{{complainant_email}}": { "type": "email", "description": { "en": "Your email address", "ta": "உங்கள் மின்னஞ்சல் முகவரி" } },
+    "{{opponent_name}}": { "type": "text", "description": { "en": "Name of the seller or company", "ta": "விற்பனையாளர் அல்லது நிறுவனத்தின் பெயர்" } },
+    "{{opponent_address}}": { "type": "textarea", "description": { "en": "Full address of the seller", "ta": "விற்பனையாளரின் முழு முகவரி" } },
+    "{{purchase_date}}": { "type": "date", "description": { "en": "Date of purchase or service", "ta": "கொள்முதல் அல்லது சேவை தேதி" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the issue in detail", "ta": "சிக்கலை விரிவாக விவரிக்கவும்" } },
+    "{{relief_sought}}": { "type": "textarea", "description": { "en": "What compensation or action do you seek?", "ta": "என்ன இழப்பீடு அல்லது நடவடிக்கையை நீங்கள் கோருகிறீர்கள்?" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], resident of [Address], do hereby submit this complaint against [Opponent Name], located at [Opponent Address]. I purchased [Product/Service] on [Date] for a total amount of ₹[Amount]. The product is defective because [describe defect]. Despite repeated requests, the opposite party has failed to address the issue. I seek relief of ₹[Amount] as compensation for the loss suffered.",
+    "ta": "நான், [மனுதாரர் பெயர்], [முகவரி]-ல் வசிப்பவர், [எதிர்க்கட்சி பெயர்], [முகவரி]-ல் உள்ளவர்களுக்கு எதிராக இந்தப் புகாரைச் சமர்ப்பிக்கிறேன். [தேதி] அன்று [பொருள்/சேவை]-ஐ மொத்தம் ₹[தொகை]-க்கு வாங்கினேன். [குறைபாட்டை விவரிக்கவும்] காரணமாக பொருள் குறைபாடுடையது. மீண்டும் மீண்டும் கோரியும், எதிர்க்கட்சி இதைத் தீர்க்க தவறிவிட்டது. ஏற்பட்ட இழப்பிற்கு இழப்பீடாக ₹[தொகை]-ஐ நிவாரணமாக கோருகிறேன்."
+  },
+  "language_support": {
+    "available": ["en", "ta"],
+    "default": "en"
+  },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z",
+    "updated_at": "2026-07-18T00:00:00Z",
+    "category": "consumer_rights",
+    "complexity": "medium",
+    "estimated_time_minutes": 30,
+    "fee_required": false,
+    "legal_aid_available": true,
+    "limitation_period_days": 730,
+    "applicable_for_states": ["all"],
+    "tags": ["consumer", "defective_product", "poor_service", "refund", "compensation"]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "template_id": "rti_application",
+  "version": "2.0",
+  "title": { "en": "RTI Application", "ta": "தகவல் அறியும் உரிமை விண்ணப்பம்" },
+  "description": { "en": "File a Right to Information (RTI) application to seek information from any public authority in India under the RTI Act, 2005.", "ta": "தகவல் அறியும் உரிமைச் சட்டம், 2005-ன் கீழ் இந்தியாவில் உள்ள எந்தவொரு பொது அதிகாரத்திடமிருந்தும் தகவலைப் பெற விண்ணப்பிக்கவும்." },
+  "complaint_type": "rti",
+  "authority": {
+    "name": { "en": "Central / State Public Information Officer (PIO)", "ta": "மத்திய / மாநில பொது தகவல் அதிகாரி (PIO)" },
+    "department": { "en": "Concerned Public Authority", "ta": "சம்பந்தப்பட்ட பொது அதிகாரம்" },
+    "jurisdiction": { "en": "Central / State Level", "ta": "மத்திய / மாநில அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "Right to Information Act, 2005 — Section 6(1): Application for obtaining information",
+      "Right to Information Act, 2005 — Section 7(1): Disposal of application within 30 days",
+      "Right to Information Act, 2005 — Section 8: Exemptions from disclosure",
+      "Right to Information Act, 2005 — Section 19: Appeal process"
+    ],
+    "ta": [
+      "தகவல் அறியும் உரிமைச் சட்டம், 2005 — பிரிவு 6(1): தகவல் பெறுவதற்கான விண்ணப்பம்",
+      "தகவல் அறியும் உரிமைச் சட்டம், 2005 — பிரிவு 7(1): 30 நாட்களுக்குள் விண்ணப்பத்தை தீர்ப்பது",
+      "தகவல் அறியும் உரிமைச் சட்டம், 2005 — பிரிவு 8: வெளியீட்டில் இருந்து விலக்குகள்",
+      "தகவல் அறியும் உரிமைச் சட்டம், 2005 — பிரிவு 19: மேல்முறையீட்டு செயல்முறை"
+    ]
+  },
+  "required_fields": [
+    { "key": "applicant_name", "label": { "en": "Full Name of Applicant", "ta": "விண்ணப்பதாரரின் முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "applicant_address", "label": { "en": "Complete Postal Address", "ta": "முழு அஞ்சல் முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "applicant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "applicant_email", "label": { "en": "Email Address", "ta": "மின்னஞ்சல் முகவரி" }, "type": "email", "validation": { "pattern": "^[\\w.-]+@[\\w.-]+\\.\\w{2,}$" } },
+    { "key": "public_authority", "label": { "en": "Name of Public Authority / Department", "ta": "பொது அதிகாரம் / துறையின் பெயர்" }, "type": "text", "validation": { "min_length": 5, "max_length": 255 } },
+    { "key": "information_required", "label": { "en": "Details of Information Sought", "ta": "கோரப்படும் தகவலின் விவரங்கள்" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 5000 } },
+    { "key": "time_period", "label": { "en": "Time Period for Which Information is Sought", "ta": "எந்த காலகட்டத்திற்கு தகவல் கோரப்படுகிறது" }, "type": "text", "validation": { "min_length": 3, "max_length": 100 } }
+  ],
+  "optional_fields": [
+    { "key": "reference_number", "label": { "en": "Previous Reference / File Number (if any)", "ta": "முந்தைய குறிப்பு / கோப்பு எண் (ஏதேனும் இருந்தால்)" }, "type": "text" },
+    { "key": "mode_of_submission", "label": { "en": "Mode of Submission (Online/Post/In Person)", "ta": "சமர்ப்பிப்பு முறை (ஆன்லைன்/அஞ்சல்/நேரில்)" }, "type": "select", "options": ["online", "post", "in_person"] },
+    { "key": "preferred_language", "label": { "en": "Preferred Language for Information", "ta": "தகவலுக்கான விருப்ப மொழி" }, "type": "text" },
+    { "key": "is_bpl", "label": { "en": "Are you Below Poverty Line (BPL)?", "ta": "நீங்கள் வறுமைக் கோட்டிற்கு கீழ் உள்ளவரா?" }, "type": "boolean" }
+  ],
+  "documents_required": [
+    { "key": "id_proof", "label": { "en": "ID Proof (Aadhaar / Voter ID)", "ta": "அடையாள ஆவணம் (ஆதார் / வாக்காளர் அடையாள அட்டை)" }, "mandatory": true },
+    { "key": "fee_proof", "label": { "en": "RTI Fee Payment Proof (₹10)", "ta": "ஆர்டிஐ கட்டணம் செலுத்திய ஆதாரம் (₹10)" }, "mandatory": true },
+    { "key": "bpl_certificate", "label": { "en": "BPL Certificate (if claiming fee exemption)", "ta": "வறுமைக் கோடு சான்றிதழ் (கட்டண விலக்கு கோரினால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{applicant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{applicant_address}}": { "type": "textarea", "description": { "en": "Your postal address for reply", "ta": "பதிலுக்கான உங்கள் அஞ்சல் முகவரி" } },
+    "{{public_authority}}": { "type": "text", "description": { "en": "Name of the government department", "ta": "அரசுத் துறையின் பெயர்" } },
+    "{{information_required}}": { "type": "textarea", "description": { "en": "Clearly state what information you need", "ta": "உங்களுக்கு என்ன தகவல் தேவை என்பதை தெளிவாகக் கூறவும்" } },
+    "{{time_period}}": { "type": "text", "description": { "en": "Time period for the information (e.g., 2024-2025)", "ta": "தகவலுக்கான காலம் (எ.கா., 2024-2025)" } }
+  },
+  "sample_text": {
+    "en": "To, The Public Information Officer, [Department Name], [Address]. Sub: Application for information under RTI Act, 2005. I, [Applicant Name], hereby request the following information under Section 6(1) of the RTI Act, 2005: [list information required]. The information pertains to the period [time period]. I am an Indian citizen. Please provide the information within 30 days as per Section 7(1). I am enclosing the RTI fee of ₹10.",
+    "ta": "அனுப்புநர்: [விண்ணப்பதாரர் பெயர்], [முகவரி]. பொது தகவல் அதிகாரி அவர்களுக்கு, [துறை பெயர்], [முகவரி]. பொருள்: தகவல் அறியும் உரிமைச் சட்டம், 2005-ன் கீழ் தகவலுக்கான விண்ணப்பம். நான், [விண்ணப்பதாரர் பெயர்], ஆர்டிஐ சட்டம், 2005-ன் பிரிவு 6(1)-ன் கீழ் பின்வரும் தகவல்களைக் கோருகிறேன்: [தேவையான தகவல்கள்]. இந்த தகவல் [காலம்] காலத்துடன் தொடர்புடையது. நான் இந்திய குடிமகன். பிரிவு 7(1)-ன் படி 30 நாட்களுக்குள் தகவலை வழங்கவும். ₹10 ஆர்டிஐ கட்டணத்தை இணைத்துள்ளேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "rti", "complexity": "low", "estimated_time_minutes": 20,
+    "fee_required": true, "fee_amount": 10, "legal_aid_available": false, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["rti", "information", "government", "transparency"]
+  }
+}

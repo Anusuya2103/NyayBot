@@ -1,0 +1,61 @@
+{
+  "template_id": "municipality_complaint",
+  "version": "2.0",
+  "title": { "en": "Municipality / Corporation Complaint", "ta": "நகராட்சி / மாநகராட்சி புகார்" },
+  "description": { "en": "File a complaint regarding municipal issues including garbage collection, road maintenance, street lights, drainage, sewage, public parks, or property tax issues.", "ta": "குப்பை சேகரிப்பு, சாலை பராமரிப்பு, தெரு விளக்குகள், வடிகால், கழிவுநீர், பொது பூங்காக்கள் அல்லது சொத்து வரி பிரச்சினைகள் உள்ளிட்ட நகராட்சி பிரச்சினைகள் தொடர்பாக புகார் தாக்கல் செய்யவும்." },
+  "complaint_type": "municipality",
+  "authority": {
+    "name": { "en": "Municipal Commissioner / Zonal Officer", "ta": "நகராட்சி ஆணையர் / மண்டல அதிகாரி" },
+    "department": { "en": "Municipal Corporation / Municipality / Nagar Panchayat", "ta": "மாநகராட்சி / நகராட்சி / நகர பஞ்சாயத்து" },
+    "jurisdiction": { "en": "Ward / Zone Level", "ta": "வார்டு / மண்டல அளவில்" }
+  },
+  "legal_sections": {
+    "en": [
+      "State Municipal Corporation Act — Powers and duties of municipality",
+      "Solid Waste Management Rules, 2016",
+      "Public Health Act — Duty to maintain sanitation"
+    ],
+    "ta": [
+      "மாநில நகராட்சி கழக சட்டம் — நகராட்சியின் அதிகாரங்கள் மற்றும் கடமைகள்",
+      "திடக்கழிவு மேலாண்மை விதிகள், 2016",
+      "பொது சுகாதார சட்டம் — சுகாதாரத்தை பராமரிக்கும் கடமை"
+    ]
+  },
+  "required_fields": [
+    { "key": "complainant_name", "label": { "en": "Full Name", "ta": "முழுப் பெயர்" }, "type": "text", "validation": { "min_length": 2, "max_length": 255 } },
+    { "key": "complainant_address", "label": { "en": "Complete Address with Ward Number", "ta": "வார்டு எண்ணுடன் கூடிய முழு முகவரி" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } },
+    { "key": "complainant_phone", "label": { "en": "Phone Number", "ta": "தொலைபேசி எண்" }, "type": "tel", "validation": { "pattern": "^[6-9]\\d{9}$" } },
+    { "key": "ward_number", "label": { "en": "Ward Number", "ta": "வார்டு எண்" }, "type": "text", "validation": { "min_length": 1, "max_length": 10 } },
+    { "key": "complaint_type", "label": { "en": "Type of Issue", "ta": "பிரச்சினை வகை" }, "type": "select", "options": ["garbage", "road_damage", "street_light", "drainage", "sewage", "park_maintenance", "property_tax", "encroachment", "stray_animals", "other"], "validation": { "required": true } },
+    { "key": "complaint_description", "label": { "en": "Detailed Description", "ta": "விரிவான விளக்கம்" }, "type": "textarea", "validation": { "min_length": 20, "max_length": 5000 } },
+    { "key": "location_details", "label": { "en": "Specific Location / Landmark", "ta": "குறிப்பிட்ட இடம் / அடையாளம்" }, "type": "textarea", "validation": { "min_length": 10, "max_length": 500 } }
+  ],
+  "optional_fields": [
+    { "key": "property_number", "label": { "en": "Property Tax Assessment Number", "ta": "சொத்து வரி மதிப்பீட்டு எண்" }, "type": "text" },
+    { "key": "duration", "label": { "en": "Duration of Problem (days/months)", "ta": "பிரச்சினையின் காலம் (நாட்கள்/மாதங்கள்)" }, "type": "text" },
+    { "key": "previous_complaint_number", "label": { "en": "Previous Complaint Number", "ta": "முந்தைய புகார் எண்" }, "type": "text" }
+  ],
+  "documents_required": [
+    { "key": "id_proof", "label": { "en": "ID Proof", "ta": "அடையாள ஆவணம்" }, "mandatory": true },
+    { "key": "photos", "label": { "en": "Photographs of the Issue", "ta": "பிரச்சினையின் புகைப்படங்கள்" }, "mandatory": true },
+    { "key": "tax_receipt", "label": { "en": "Property Tax Receipt (if tax related)", "ta": "சொத்து வரி ரசீது (வரி சார்ந்திருந்தால்)" }, "mandatory": false }
+  ],
+  "placeholders": {
+    "{{complainant_name}}": { "type": "text", "description": { "en": "Your full name", "ta": "உங்கள் முழுப் பெயர்" } },
+    "{{ward_number}}": { "type": "text", "description": { "en": "Your ward number", "ta": "உங்கள் வார்டு எண்" } },
+    "{{complaint_description}}": { "type": "textarea", "description": { "en": "Describe the municipal issue", "ta": "நகராட்சி பிரச்சினையை விவரிக்கவும்" } },
+    "{{location_details}}": { "type": "textarea", "description": { "en": "Specific location or landmark", "ta": "குறிப்பிட்ட இடம் அல்லது அடையாளம்" } }
+  },
+  "sample_text": {
+    "en": "I, [Complainant Name], resident of Ward No. [Ward Number], [Address], hereby bring to your attention the issue of [complaint type] at [Location]. The problem is: [description]. This has been ongoing for [duration]. I request the Municipal Corporation to take immediate action.",
+    "ta": "நான், [மனுதாரர் பெயர்], வார்டு எண் [வார்டு எண்], [முகவரி]-ல் வசிப்பவர், [இடம்]-ல் உள்ள [புகார் வகை] பிரச்சினையை உங்கள் கவனத்திற்குக் கொண்டு வருகிறேன். பிரச்சினை: [விளக்கம்]. இது [காலம்] ஆக தொடர்கிறது. மாநகராட்சி உடனடி நடவடிக்கை எடுக்குமாறு கேட்டுக்கொள்கிறேன்."
+  },
+  "language_support": { "available": ["en", "ta"], "default": "en" },
+  "metadata": {
+    "created_at": "2026-07-18T00:00:00Z", "updated_at": "2026-07-18T00:00:00Z",
+    "category": "municipal", "complexity": "low", "estimated_time_minutes": 20,
+    "fee_required": false, "legal_aid_available": false, "limitation_period_days": 0,
+    "applicable_for_states": ["all"],
+    "tags": ["municipality", "corporation", "garbage", "road", "drainage", "tax"]
+  }
+}
